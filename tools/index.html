@@ -96,7 +96,208 @@ footer.hint{border-color:var(--line);color:#65717a}
 }
 @media(max-width:420px){main{padding:0 12px}.side .nav{flex-basis:calc(50% - 5px);font-size:11px}}
 
-</style></head><body><div class="ambient" aria-hidden="true"></div><canvas id="silver-field" aria-hidden="true"></canvas><div class="shell"><aside class="side"><div class="brand">◇ TAHA HESARAKI<small>N E X U S</small></div><label>فضای کاری</label><div class="form"><select id="workspace" class="field"></select><button class="btn" id="newws">＋</button></div><nav><button class="nav active" data-page="dashboard"><i>◈</i>داشبورد</button><button class="nav" data-page="projects"><i>▦</i>پروژه‌ها</button><button class="nav" data-page="studio"><i>⌘</i>محیط کدنویسی</button><button class="nav" data-page="files"><i>▤</i>مدیریت فایل‌ها</button><button class="nav" data-page="analytics"><i>⌁</i>گزارش‌ها</button></nav><div class="bottom"><span class="dot"></span>ذخیره‌سازی محلی<br><br>اطلاعات در همین مرورگر و دستگاه باقی می‌ماند</div></aside><main><header class="top"><div><b>طاها حصارکی / <span id="section">داشبورد</span></b><small>محیط کاری شخصی</small></div><div class="actions"><button class="btn" id="backup">⇩ پشتیبان‌گیری</button></div></header><section class="view" id="view">Loading TAHA HESARAKI…</section><footer class="hint">ابزار شخصی طاها حصارکی • نسخه ۱٫۰</footer></main></div><div id="toast"></div><input id="importer" type="file" accept=".json,.txt,.md,.csv" hidden>
+
+/* === NEXORIA NEXUS — aligned with the main portfolio identity === */
+:root{
+  --line:rgba(151,168,255,.17);
+  --soft:rgba(151,168,255,.105);
+  --text:#f1f3ff;
+  --muted:#9ba8c9;
+  --accent-violet:#9e69ff;
+  --accent-cyan:#45d7ed;
+  --accent-blue:#718bff;
+  color-scheme:dark;
+  font-family:Tahoma,"Segoe UI",Arial,sans-serif;
+}
+html,body{background:#070914!important;color:#f1f3ff}
+body{font:400 13px/1.9 Tahoma,"Segoe UI",Arial,sans-serif}
+body:before{
+  background:
+    radial-gradient(ellipse at 78% 8%,rgba(99,73,218,.18),transparent 36%),
+    radial-gradient(ellipse at 8% 78%,rgba(26,174,221,.105),transparent 36%),
+    linear-gradient(180deg,#070914,#090e20 60%,#070914);
+}
+body:after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.16;background-image:radial-gradient(rgba(167,181,255,.28) .65px,transparent .65px);background-size:27px 27px}
+#silver-field{opacity:.28;mix-blend-mode:screen}
+.shell{position:relative;z-index:2;max-width:1920px;background:transparent}
+.side{
+  background:rgba(8,12,29,.88);
+  border-color:var(--line);
+  box-shadow:inset -1px 0 rgba(151,168,255,.035);
+  backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px)
+}
+.brand{
+  display:flex;align-items:center;gap:12px;
+  padding:4px 10px 34px;
+  color:#f3f5ff;font:800 12px Arial,Helvetica,sans-serif;
+  letter-spacing:1.55px
+}
+.brand:before{display:none}
+.brand-mark{
+  display:grid;place-items:center;flex:0 0 42px;
+  width:42px;height:42px;margin:0;
+  border:1px solid rgba(255,255,255,.35);border-radius:14px;
+  background:linear-gradient(145deg,#9859ff,#684be2 55%,#28bddd);
+  color:#fff;font:900 16px Arial,sans-serif;letter-spacing:-1px;
+  box-shadow:0 8px 26px rgba(113,81,255,.27),inset 0 1px 0 rgba(255,255,255,.3)
+}
+.brand-copy{display:grid;gap:6px;min-width:0}
+.brand-copy small{
+  display:block;margin:0;color:#7e8aaa;
+  font:8px Arial,Helvetica,sans-serif;letter-spacing:2.6px
+}
+.side label{color:#8794b7;font:9px Arial,sans-serif;letter-spacing:1.7px}
+.side select,.field{
+  background:rgba(8,14,34,.9);border:1px solid var(--line);
+  border-radius:12px;color:#e5eaff;padding:12px
+}
+.side select:focus,.field:focus{
+  border-color:rgba(69,215,237,.56);background:#0d1630;
+  box-shadow:0 0 0 3px rgba(69,215,237,.075)
+}
+.field::placeholder{color:#7381a5}
+.nav{
+  border:1px solid transparent;border-radius:14px;
+  color:#9ba8c9;padding:13px 15px;
+  transition:color .25s,background .25s,border-color .25s,transform .25s
+}
+.nav:hover{
+  color:#f3f5ff;background:rgba(92,100,196,.12);
+  border-color:rgba(151,168,255,.17);transform:translateX(-2px)
+}
+.nav.active{
+  color:#fff;
+  background:linear-gradient(105deg,rgba(137,90,255,.22),rgba(40,185,223,.075));
+  border-color:rgba(146,137,255,.28);
+  box-shadow:inset -2px 0 #9e69ff,0 8px 25px rgba(0,0,0,.12)
+}
+.nav i{color:#8edff1}
+.bottom{border-color:var(--line);color:#8290b3}
+.dot{background:#76e5bd;box-shadow:0 0 10px rgba(118,229,189,.7)}
+main{padding:0 clamp(18px,3vw,42px);background:transparent}
+.top{height:84px;border-color:var(--line)}
+.top b{color:#eaf0ff;font-size:13px;font-weight:700}
+.top small{color:#8d9abd}
+.actions{gap:9px}
+.btn,.primary,.secondary,.danger{
+  border:1px solid rgba(151,168,255,.2);border-radius:13px;
+  padding:11px 16px;background:rgba(20,28,58,.68);
+  color:#dce5ff;font-size:10px;
+  transition:background .22s,border-color .22s,color .22s,transform .22s,box-shadow .22s
+}
+.btn:hover,.secondary:hover{
+  border-color:rgba(69,215,237,.45);
+  background:rgba(33,49,88,.78);color:#fff;
+  transform:translateY(-2px)
+}
+.primary{
+  border-color:rgba(151,120,255,.35);
+  background:linear-gradient(110deg,#8f50f5,#684bdf 54%,#329bcf);
+  color:#fff;font-weight:700;
+  box-shadow:0 9px 26px rgba(111,77,234,.2),inset 0 1px 0 rgba(255,255,255,.2)
+}
+.primary:hover{
+  border-color:rgba(97,220,239,.5);
+  background:linear-gradient(110deg,#a16aff,#765cf0 54%,#42c9e6);
+  color:#fff;transform:translateY(-2px);
+  box-shadow:0 14px 30px rgba(111,77,234,.3)
+}
+.danger{border-color:rgba(247,126,150,.25);background:rgba(85,24,53,.22);color:#f2a4b7}
+.danger:hover{border-color:rgba(247,126,150,.55);background:rgba(115,28,60,.35)}
+.view{max-width:1280px;padding-top:38px}
+.view:before{background:linear-gradient(90deg,transparent,rgba(143,115,255,.48),rgba(69,215,237,.38),transparent)}
+.kicker{color:#8292ba;font:9px Arial,sans-serif;letter-spacing:1.8px}
+.kicker:before{background:linear-gradient(90deg,#9e69ff,#45d7ed)}
+.head h1{color:#f0f3ff;font-weight:800;letter-spacing:-.035em}
+.head p,.hint{color:#9ba8c9}
+.stat,.panel,.card{
+  border:1px solid rgba(151,168,255,.16);border-radius:21px;
+  background:linear-gradient(145deg,rgba(21,29,61,.87),rgba(9,15,34,.88));
+  box-shadow:0 17px 48px rgba(0,0,0,.2),inset 0 1px 0 rgba(255,255,255,.025);
+  backdrop-filter:blur(12px)
+}
+.stat:before,.panel:before,.card:before{
+  height:1px;background:linear-gradient(90deg,transparent,rgba(157,122,255,.48),rgba(69,215,237,.34),transparent)
+}
+.stat{color:#9ba8c9}
+.stat:after{
+  border-color:rgba(144,125,255,.14);
+  box-shadow:0 0 0 15px rgba(144,125,255,.028),0 0 0 31px rgba(69,215,237,.018)
+}
+.num{
+  color:#f4f6ff;font:700 32px Arial,Helvetica,sans-serif;
+  text-shadow:0 0 24px rgba(144,119,255,.2)
+}
+.panel h3,.card h3{color:#eff2ff;font-weight:700}
+.row{border-color:rgba(151,168,255,.13)}
+.row strong{color:#e6ecff}
+.row small{color:#8997bb}
+.track{height:5px;border-radius:99px;background:#1a2342}
+.fill{border-radius:99px;background:linear-gradient(90deg,#985cff,#6f86ff,#45d7ed);box-shadow:0 0 13px rgba(91,169,244,.28)}
+.form{
+  border:1px solid rgba(151,168,255,.15);border-radius:16px;
+  background:rgba(12,19,43,.55);padding:16px
+}
+.cards .card{transition:border-color .25s,background .25s,transform .25s,box-shadow .25s}
+.card:hover{
+  border-color:rgba(69,215,237,.36);
+  background:linear-gradient(145deg,rgba(31,40,82,.94),rgba(10,17,38,.94));
+  transform:translateY(-4px);box-shadow:0 23px 55px rgba(0,0,0,.28)
+}
+.tag{
+  border-radius:99px;border-color:rgba(151,168,255,.19);
+  background:rgba(107,99,194,.13);color:#bdc8ed
+}
+.task{border-color:rgba(151,168,255,.13);color:#d7e0fa}
+.task input{accent-color:#9e69ff}
+.editor{
+  border-radius:15px;border-color:rgba(151,168,255,.2);
+  background:linear-gradient(145deg,#080e20,#050916);
+  color:#dbe5ff;caret-color:#45d7ed
+}
+.editor:focus{border-color:rgba(69,215,237,.48);box-shadow:0 0 0 3px rgba(69,215,237,.06)}
+.preview{border:1px solid rgba(151,168,255,.25);border-radius:15px}
+.file{
+  border:1px solid rgba(151,168,255,.16);border-radius:14px;
+  background:linear-gradient(110deg,rgba(22,31,66,.8),rgba(9,15,34,.86))
+}
+.file b{color:#e5ebff}.file small{color:#8998bb}
+.setting{border-color:rgba(151,168,255,.14);color:#d7e0fa}
+.toast{
+  border:1px solid rgba(151,168,255,.27);border-radius:14px;
+  background:linear-gradient(120deg,#1d2550,#0b1830);
+  color:#f4f6ff;box-shadow:0 15px 45px rgba(0,0,0,.5)
+}
+footer.hint{border-color:rgba(151,168,255,.14);color:#7888ad}
+@media(max-width:1000px){.side{width:235px;flex-basis:235px}}
+@media(max-width:760px){
+  .side{background:rgba(8,12,29,.96);border-bottom:1px solid rgba(151,168,255,.16)}
+  .brand{padding:0 5px 12px}
+  .brand-mark{flex-basis:37px;width:37px;height:37px;border-radius:12px;font-size:14px}
+  .brand-copy{font-size:11px}
+  .brand-copy small{margin:0;font-size:7px;letter-spacing:2px}
+  .side nav{gap:7px}
+  .side .nav{border-radius:11px;padding:10px 11px;background:rgba(17,25,53,.42)}
+  .side .nav.active{box-shadow:inset 0 -2px #9e69ff;border-color:rgba(151,168,255,.24)}
+  main{padding:0 16px}
+  .top{height:68px}
+  .view{padding:27px 0}
+  .head h1{font-size:clamp(27px,6vw,36px)}
+  .panel,.card{border-radius:18px}
+}
+@media(max-width:420px){
+  main{padding:0 12px}
+  .side .nav{flex-basis:calc(50% - 5px);font-size:10px}
+  .actions .btn{padding:9px 11px;font-size:9px}
+  .stats{gap:8px}
+  .stat{padding:13px}
+  .num{font-size:24px}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+}
+
+</style></head><body><div class="ambient" aria-hidden="true"></div><canvas id="silver-field" aria-hidden="true"></canvas><div class="shell"><aside class="side"><div class="brand"><span class="brand-mark" aria-hidden="true">TH</span><span class="brand-copy">TAHA HESARAKI<small>NEXORIA NEXUS</small></span></div><label>فضای کاری</label><div class="form"><select id="workspace" class="field"></select><button class="btn" id="newws">＋</button></div><nav><button class="nav active" data-page="dashboard"><i>◈</i>داشبورد</button><button class="nav" data-page="projects"><i>▦</i>پروژه‌ها</button><button class="nav" data-page="studio"><i>⌘</i>محیط کدنویسی</button><button class="nav" data-page="files"><i>▤</i>مدیریت فایل‌ها</button><button class="nav" data-page="analytics"><i>⌁</i>گزارش‌ها</button></nav><div class="bottom"><span class="dot"></span>ذخیره‌سازی محلی<br><br>اطلاعات در همین مرورگر و دستگاه باقی می‌ماند</div></aside><main><header class="top"><div><b>طاها حصارکی / <span id="section">داشبورد</span></b><small>محیط کاری شخصی</small></div><div class="actions"><button class="btn" id="backup">⇩ پشتیبان‌گیری</button></div></header><section class="view" id="view">Loading TAHA HESARAKI…</section><footer class="hint">ابزار شخصی طاها حصارکی • نسخه ۱٫۰</footer></main></div><div id="toast"></div><input id="importer" type="file" accept=".json,.txt,.md,.csv" hidden>
 <script>
 /* Embedded database.js: IndexedDB with localStorage fallback */
 const DB="taha-personal-workspace-db",TABLES=["workspaces","projects","tasks","files","snippets"],FALL="taha-workspace-fallback-v1";let dbPromise;const MEMORY={};
