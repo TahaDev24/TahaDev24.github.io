@@ -297,6 +297,42 @@ footer.hint{border-color:rgba(151,168,255,.14);color:#7888ad}
   *,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
 }
 
+
+/* Compact workspace navigation — replaces oversized menu treatment */
+.side{width:218px;flex:0 0 218px;padding:22px 13px 16px}
+.brand{padding:2px 7px 25px;gap:10px;font-size:11px;letter-spacing:1.15px}
+.brand-mark{flex-basis:34px;width:34px;height:34px;border-radius:10px;font-size:13px}
+.brand-copy{gap:4px}
+.brand-copy small{font-size:7px;letter-spacing:1.8px}
+.side label{margin:0 8px 7px;font-size:8px;letter-spacing:1.2px}
+.side .form{gap:6px;margin-bottom:18px}
+.side select,.field{padding:9px 10px;font-size:11px}
+.side nav{display:flex;flex-direction:column;flex-wrap:nowrap;gap:4px;width:100%}
+.side .nav{display:flex;flex:0 0 auto;width:100%;justify-content:flex-start;gap:10px;margin:0;padding:9px 11px;border:1px solid transparent;border-radius:9px;background:transparent;color:#9ba8c9;font-size:11px;line-height:1.3;white-space:nowrap}
+.side .nav i{display:grid;place-items:center;flex:0 0 17px;width:17px;font-size:13px;color:#8edff1}
+.side .nav:hover{transform:none;background:rgba(92,100,196,.08);border-color:rgba(151,168,255,.1)}
+.side .nav.active{background:rgba(137,90,255,.11);border-color:rgba(146,137,255,.16);box-shadow:inset -2px 0 #9e69ff}
+.bottom{padding:13px 8px 0;font-size:9px;line-height:1.8}
+@media(max-width:1000px){.side{width:205px;flex-basis:205px}}
+@media(max-width:760px){
+ .side{display:block;width:auto;min-height:0;padding:11px 12px 9px}
+ .brand{padding:0 4px 10px;font-size:10px}
+ .brand-mark{flex-basis:31px;width:31px;height:31px;border-radius:9px;font-size:12px}
+ .brand-copy{gap:3px}
+ .brand-copy small{font-size:6px;letter-spacing:1.5px}
+ .side label,.side .form,.bottom{display:none}
+ .side nav{display:flex;flex-direction:row;flex-wrap:nowrap;gap:5px;width:100%;overflow-x:auto;overflow-y:hidden;padding:0 0 3px;scrollbar-width:none}
+ .side nav::-webkit-scrollbar{display:none}
+ .side .nav{display:inline-flex;flex:0 0 auto;width:auto;justify-content:center;gap:7px;margin:0;padding:8px 10px;border-radius:8px;font-size:10px}
+ .side .nav i{flex-basis:auto;width:auto;font-size:12px}
+ .side .nav.active{box-shadow:inset 0 -2px #9e69ff}
+ main{padding:0 16px}
+}
+@media(max-width:420px){
+ .side{padding:9px 9px 7px}
+ .side .nav{padding:7px 9px;font-size:9px;gap:6px}
+ main{padding:0 12px}
+}
 </style></head><body><div class="ambient" aria-hidden="true"></div><canvas id="silver-field" aria-hidden="true"></canvas><div class="shell"><aside class="side"><div class="brand"><span class="brand-mark" aria-hidden="true">TH</span><span class="brand-copy">TAHA HESARAKI<small>NEXORIA NEXUS</small></span></div><label>فضای کاری</label><div class="form"><select id="workspace" class="field"></select><button class="btn" id="newws">＋</button></div><nav><button class="nav active" data-page="dashboard"><i>◈</i>داشبورد</button><button class="nav" data-page="projects"><i>▦</i>پروژه‌ها</button><button class="nav" data-page="studio"><i>⌘</i>محیط کدنویسی</button><button class="nav" data-page="files"><i>▤</i>مدیریت فایل‌ها</button><button class="nav" data-page="analytics"><i>⌁</i>گزارش‌ها</button></nav><div class="bottom"><span class="dot"></span>ذخیره‌سازی محلی<br><br>اطلاعات در همین مرورگر و دستگاه باقی می‌ماند</div></aside><main><header class="top"><div><b>طاها حصارکی / <span id="section">داشبورد</span></b><small>محیط کاری شخصی</small></div><div class="actions"><button class="btn" id="backup">⇩ پشتیبان‌گیری</button></div></header><section class="view" id="view">Loading TAHA HESARAKI…</section><footer class="hint">ابزار شخصی طاها حصارکی • نسخه ۱٫۰</footer></main></div><div id="toast"></div><input id="importer" type="file" accept=".json,.txt,.md,.csv" hidden>
 <script>
 /* Embedded database.js: IndexedDB with localStorage fallback */
