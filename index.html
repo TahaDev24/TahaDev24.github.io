@@ -328,65 +328,58 @@
       .reveal{opacity:1;transform:none}
     }
   
-    /* === Centered identity hero: balanced, portfolio-first composition === */
+    /* === Open, centered hero — no enclosing card === */
     .hero.hero--identity{min-height:0;padding:72px 0 42px;position:relative;isolation:isolate;overflow:hidden}
-    .hero--identity:before{width:min(980px,95vw);height:min(980px,95vw);inset:50% auto auto 50%;transform:translate(-50%,-52%);border:1px solid rgba(126,125,255,.105);box-shadow:0 0 0 68px rgba(104,102,255,.018),0 0 0 138px rgba(60,200,234,.012)}
+    .hero--identity:before{width:min(980px,95vw);height:min(980px,95vw);inset:47% auto auto 50%;transform:translate(-50%,-50%);border:1px solid rgba(126,125,255,.105);box-shadow:0 0 0 68px rgba(104,102,255,.018),0 0 0 138px rgba(60,200,234,.012)}
     .hero-aura{position:absolute;z-index:-1;pointer-events:none;border-radius:50%;filter:blur(2px)}
-    .hero-aura-one{width:560px;height:340px;top:3%;left:50%;transform:translateX(-50%);background:radial-gradient(ellipse,rgba(111,75,231,.18),transparent 70%)}
-    .hero-aura-two{width:580px;height:270px;bottom:2%;left:50%;transform:translateX(-50%);background:radial-gradient(ellipse,rgba(33,173,221,.105),transparent 70%)}
-    .hero-stage{position:relative;max-width:1060px;margin:0 auto;padding:24px 44px 30px;border:1px solid rgba(149,164,255,.21);border-radius:34px;background:linear-gradient(145deg,rgba(17,24,52,.84),rgba(8,13,30,.88));box-shadow:0 35px 100px rgba(0,0,0,.32),inset 0 1px 0 rgba(255,255,255,.055);overflow:hidden;isolation:isolate}
-    .hero-stage:before{content:"";position:absolute;inset:0 12% auto;height:1px;background:linear-gradient(90deg,transparent,rgba(158,105,255,.7),rgba(69,215,237,.7),transparent);box-shadow:0 0 18px rgba(87,184,255,.22)}
-    .hero-stage:after{content:"";position:absolute;width:570px;height:570px;left:50%;top:48%;transform:translate(-50%,-50%);border:1px solid rgba(120,130,255,.075);border-radius:50%;box-shadow:0 0 0 50px rgba(112,101,255,.018),0 0 0 100px rgba(69,215,237,.012);z-index:-1;pointer-events:none}
-    .hero-stage-top{display:flex;justify-content:space-between;align-items:center;gap:15px;color:#7784a6;font:9px Arial,sans-serif;letter-spacing:2px;direction:ltr}
-    .hero-stage-top b{color:var(--cyan);padding:0 5px}
-    .hero-stage-status{display:flex;align-items:center;gap:8px;color:#93a1c1}
-    .hero-stage-status i{display:inline-block;width:6px;height:6px;border-radius:50%;background:#76e5bd;box-shadow:0 0 12px rgba(118,229,189,.8)}
-    .hero-center{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;text-align:center;padding:24px 0 34px}
-    .hero-monogram{width:92px;height:92px;position:relative;display:grid;place-items:center;margin:0 auto 22px;border-radius:28px;border:1px solid rgba(178,165,255,.48);background:linear-gradient(145deg,rgba(91,70,177,.48),rgba(13,27,57,.9));box-shadow:0 0 0 9px rgba(130,100,255,.045),0 0 0 19px rgba(69,215,237,.025),0 16px 48px rgba(0,0,0,.32),inset 0 0 32px rgba(130,105,255,.2);transform:rotate(-5deg)}
-    .hero-monogram>span{font:900 34px/1 Arial,sans-serif;letter-spacing:-3px;color:#f7f8ff;text-shadow:0 0 20px rgba(160,131,255,.8);transform:rotate(5deg)}
-    .monogram-orbit{position:absolute;inset:-14px;border:1px solid rgba(69,215,237,.31);border-radius:34px;transform:rotate(31deg) scaleY(.8)}
-    .monogram-orbit.orbit-b{inset:-22px;border-color:rgba(158,105,255,.3);transform:rotate(-28deg) scaleY(.74)}
-    .monogram-point{position:absolute;width:7px;height:7px;top:9px;right:13px;border-radius:50%;background:var(--cyan);box-shadow:0 0 12px var(--cyan)}
-    .monogram-point.point-b{top:auto;right:auto;left:4px;bottom:16px;background:var(--purple);box-shadow:0 0 12px var(--purple)}
-    .hero--identity .eyebrow{margin-top:5px}
-    .hero--identity .hero-overline{margin:19px 0 8px;color:#7f8caf;font:700 9px Arial,sans-serif;letter-spacing:3.3px;direction:ltr}
-    .hero--identity .hero-overline span{color:var(--cyan);padding:0 5px}
-    .hero-name{display:flex;justify-content:center;align-items:baseline;gap:clamp(10px,2.4vw,27px);flex-wrap:wrap;margin:0;font:900 clamp(43px,7.3vw,82px)/1.16 Arial,sans-serif;letter-spacing:-4px;direction:ltr}
-    .hero-name>span{color:#f1f3ff}
-    .hero-name>strong{font-weight:900;background:linear-gradient(100deg,#a56eff 5%,#7892ff 51%,#42d9e7 95%);-webkit-background-clip:text;background-clip:text;color:transparent}
-    .hero--identity .hero-role{justify-content:center;gap:13px;margin:21px 0 0;color:#e4e9ff;font-size:15px;font-weight:700}
+    .hero-aura-one{width:620px;height:370px;top:0;left:50%;transform:translateX(-50%);background:radial-gradient(ellipse,rgba(111,75,231,.18),transparent 70%)}
+    .hero-aura-two{width:660px;height:310px;bottom:0;left:50%;transform:translateX(-50%);background:radial-gradient(ellipse,rgba(33,173,221,.105),transparent 70%)}
+    .hero-open{position:relative;z-index:1;max-width:1120px;text-align:center}
+    .hero-open-label{display:flex;align-items:center;justify-content:center;gap:12px;color:#7f8caf;font:9px Arial,sans-serif;letter-spacing:2.6px;direction:ltr}
+    .hero-open-label i{width:5px;height:5px;border-radius:50%;background:var(--cyan);box-shadow:0 0 12px var(--cyan)}
+    .hero-open-content{display:flex;flex-direction:column;align-items:center;padding:35px 0 32px}
+    .hero-emblem{width:78px;height:78px;position:relative;display:grid;place-items:center;margin:0 auto 28px;border:0;border-radius:50%;background:radial-gradient(circle,rgba(101,83,205,.27),rgba(8,15,37,.08) 68%,transparent 70%);box-shadow:0 0 42px rgba(116,91,255,.13),inset 0 0 24px rgba(98,81,210,.08)}
+    .hero-emblem>span{font:900 28px/1 Arial,sans-serif;letter-spacing:-2px;color:#f7f8ff;text-shadow:0 0 20px rgba(160,131,255,.8)}
+    .hero-emblem-orbit{position:absolute;inset:-10px;border:1px solid rgba(69,215,237,.37);border-radius:50%;transform:rotate(31deg) scaleY(.66)}
+    .hero-emblem-orbit.orbit-b{inset:-19px;border-color:rgba(158,105,255,.38);transform:rotate(-28deg) scaleY(.56)}
+    .hero-emblem-dot{position:absolute;width:6px;height:6px;top:0;right:13px;border-radius:50%;background:var(--cyan);box-shadow:0 0 12px var(--cyan)}
+    .hero-emblem-dot.dot-b{top:auto;right:auto;left:4px;bottom:11px;background:var(--purple);box-shadow:0 0 12px var(--purple)}
+    .hero--identity .eyebrow{margin-top:0}
+    .hero--identity .hero-overline{margin:21px 0 12px;color:#7f8caf;font:700 9px Arial,sans-serif;letter-spacing:3.3px;direction:ltr}
+    .hero-statement{display:flex;flex-direction:column;align-items:center;gap:0;margin:0;font-size:clamp(43px,6.2vw,72px);font-weight:900;line-height:1.42;letter-spacing:-2.2px;text-align:center}
+    .hero-statement>span{color:#f3f5ff}
+    .hero-statement>strong{font-weight:900;background:linear-gradient(100deg,#a56eff 5%,#7892ff 51%,#42d9e7 95%);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .hero--identity .hero-role{justify-content:center;gap:13px;margin:20px 0 0;color:#e4e9ff;font-size:15px;font-weight:700;flex-wrap:wrap}
     .hero--identity .hero-role i{display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--cyan);box-shadow:0 0 12px var(--cyan)}
-    .hero--identity .hero-description{max-width:690px;margin:17px auto 0;color:#aab5d2;font-size:13px;line-height:2.2;text-align:center}
+    .hero--identity .hero-description{max-width:730px;margin:17px auto 0;color:#aab5d2;font-size:13px;line-height:2.2;text-align:center}
     .hero--identity .hero-actions{justify-content:center;margin-top:27px}
-    .hero-specs{position:relative;z-index:1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid rgba(158,174,255,.14);padding-top:21px}
+    .hero-specs{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));max-width:780px;margin:7px auto 0;padding-top:22px;border-top:1px solid rgba(158,174,255,.14)}
     .hero-spec{display:flex;flex-direction:column;align-items:center;gap:5px;padding:0 14px;text-align:center;border-inline-start:1px solid rgba(158,174,255,.12)}
     .hero-spec:first-child{border-inline-start:0}
     .hero-spec small{color:#7482a6;font:8px Arial,sans-serif;letter-spacing:1.55px}
     .hero-spec strong{color:#e6ebff;font:800 13px Arial,sans-serif;letter-spacing:1.7px}
     .hero-spec span{color:#8996b6;font-size:10px}
-    .hero-scroll{justify-content:center;margin:26px auto 0;width:max-content}
+    .hero-scroll{justify-content:center;margin:25px auto 0;width:max-content}
     @media(max-width:780px){
-      .hero.hero--identity{padding:48px 0 30px}
-      .hero-stage{padding:19px 25px 24px;border-radius:27px}
-      .hero-center{padding:25px 0 29px}
-      .hero-name{font-size:clamp(39px,8.5vw,68px);letter-spacing:-2.7px}
-      .hero--identity .hero-role{font-size:13px;flex-wrap:wrap}
-      .hero--identity .hero-description{max-width:570px;font-size:12px}
+      .hero.hero--identity{padding:53px 0 32px}
+      .hero-open-content{padding:30px 0 27px}
+      .hero-statement{font-size:clamp(38px,7vw,58px);letter-spacing:-1.6px}
+      .hero--identity .hero-role{font-size:13px}
+      .hero--identity .hero-description{max-width:600px;font-size:12px}
       .hero-spec small{font-size:7px;letter-spacing:1px}
       .hero-spec strong{font-size:11px;letter-spacing:1px}
     }
     @media(max-width:500px){
-      .hero.hero--identity{padding:34px 0 25px}
-      .hero-stage{padding:16px 17px 20px;border-radius:23px}
-      .hero-stage-top{font-size:7px;letter-spacing:1.15px}
-      .hero-center{padding:23px 0 26px}
-      .hero-monogram{width:78px;height:78px;border-radius:24px;margin-bottom:19px}
-      .hero-monogram>span{font-size:29px}
-      .hero--identity .hero-overline{font-size:7px;letter-spacing:2px;margin-top:16px}
-      .hero-name{font-size:clamp(34px,10vw,49px);letter-spacing:-2px;gap:5px 13px}
-      .hero--identity .hero-role{margin-top:16px;gap:9px;font-size:11px}
-      .hero--identity .hero-description{font-size:11px;line-height:2.05;margin-top:14px}
-      .hero--identity .hero-actions{width:100%;gap:8px;margin-top:22px}
+      .hero.hero--identity{padding:39px 0 27px}
+      .hero-open-label{font-size:7px;letter-spacing:1.4px;gap:8px}
+      .hero-open-content{padding:26px 0 24px}
+      .hero-emblem{width:68px;height:68px;margin-bottom:24px}
+      .hero-emblem>span{font-size:25px}
+      .hero--identity .hero-overline{font-size:7px;letter-spacing:2px;margin:17px 0 10px}
+      .hero-statement{font-size:clamp(34px,9vw,45px);letter-spacing:-1.2px;line-height:1.55}
+      .hero--identity .hero-role{margin-top:15px;gap:9px;font-size:11px}
+      .hero--identity .hero-description{font-size:11px;line-height:2.05;margin-top:13px}
+      .hero--identity .hero-actions{width:100%;gap:8px;margin-top:21px}
       .hero--identity .hero-actions .button{flex:1;padding-inline:10px;justify-content:center;gap:9px}
       .hero-specs{padding-top:16px}
       .hero-spec{padding:0 5px;gap:4px}
@@ -455,60 +448,41 @@
     <section class="hero hero--identity" id="home">
       <div class="hero-aura hero-aura-one" aria-hidden="true"></div>
       <div class="hero-aura hero-aura-two" aria-hidden="true"></div>
-      <div class="container">
-        <div class="hero-stage reveal">
-          <div class="hero-stage-top">
-            <span>PERSONAL PORTFOLIO <b>/</b> TH—01</span>
-            <span class="hero-stage-status"><i></i> SOFTWARE / PYTHON</span>
+      <div class="hero-open container">
+        <div class="hero-open-label"><span>TAHA HESARAKI</span><i></i><span>SOFTWARE / PYTHON</span></div>
+
+        <div class="hero-open-content reveal">
+          <div class="hero-emblem" aria-hidden="true">
+            <span>TH</span>
+            <i class="hero-emblem-orbit orbit-a"></i>
+            <i class="hero-emblem-orbit orbit-b"></i>
+            <b class="hero-emblem-dot dot-a"></b>
+            <b class="hero-emblem-dot dot-b"></b>
           </div>
 
-          <div class="hero-center">
-            <div class="hero-monogram" aria-hidden="true">
-              <span>TH</span>
-              <i class="monogram-orbit orbit-a"></i>
-              <i class="monogram-orbit orbit-b"></i>
-              <b class="monogram-point point-a"></b>
-              <b class="monogram-point point-b"></b>
-            </div>
-
-            <div class="eyebrow"><span class="eyebrow-dot"></span><span data-i18n="heroBadge">PYTHON DEVELOPER / DIGITAL BUILDER</span></div>
-            <p class="hero-overline">TAHA HESARAKI <span>—</span> PERSONAL WEBSITE</p>
-            <h1 class="hero-name" dir="ltr">
-              <span data-i18n="heroTitleA">TAHA</span>
-              <strong data-i18n="heroTitleB">HESARAKI</strong>
-            </h1>
-            <div class="hero-role">
-              <span data-i18n="heroRoleA">توسعه‌دهنده پایتون</span>
-              <i></i>
-              <span data-i18n="heroRoleB">توسعه نرم‌افزار و ابزارهای دیجیتال</span>
-            </div>
-            <p class="hero-description" data-i18n="heroDescription">طراحی و پیاده‌سازی ابزارهای کاربردی، بات‌ها و سیستم‌های نرم‌افزاری؛ با تمرکز بر Python، ساختار دقیق و تجربهٔ استفاده.</p>
-
-            <div class="hero-actions">
-              <a class="button button-primary" href="#projects"><span data-i18n="heroPrimary">مشاهدهٔ پروژه‌ها</span><span class="arrow">↙</span></a>
-              <a class="button" href="https://github.com/TahaDev24" target="_blank" rel="noopener noreferrer"><span data-i18n="heroSecondary">پروفایل GitHub</span><svg width="16" height="16" viewBox="0 0 24 24"><use href="#icon-arrow"/></svg></a>
-            </div>
+          <div class="eyebrow"><span class="eyebrow-dot"></span><span data-i18n="heroBadge">پورتفولیو شخصی / توسعه نرم‌افزار</span></div>
+          <p class="hero-overline" data-i18n="heroOverline">TAHA HESARAKI / SOFTWARE &amp; PYTHON</p>
+          <h1 class="hero-statement">
+            <span data-i18n="heroTitleA">ایده‌ها را به</span>
+            <strong data-i18n="heroTitleB">نرم‌افزار تبدیل می‌کنم.</strong>
+          </h1>
+          <div class="hero-role">
+            <span data-i18n="heroRoleA">توسعه‌دهنده پایتون</span><i></i>
+            <span data-i18n="heroRoleB">سازنده محصولات نرم‌افزاری</span>
           </div>
-
-          <div class="hero-specs">
-            <div class="hero-spec">
-              <small>01 / PRIMARY STACK</small>
-              <strong>PYTHON</strong>
-              <span data-i18n="statPython">فناوری اصلی</span>
-            </div>
-            <div class="hero-spec">
-              <small>02 / BUILDING FOCUS</small>
-              <strong>SOFTWARE</strong>
-              <span data-i18n="statBuild">توسعه و ساخت</span>
-            </div>
-            <div class="hero-spec">
-              <small>03 / INTEREST AREAS</small>
-              <strong>AI / AUTOMATION</strong>
-              <span data-i18n="statAi">زمینه‌های موردعلاقه</span>
-            </div>
+          <p class="hero-description" data-i18n="heroDescription">روی ساخت ابزارهای کاربردی، بات‌ها و پروژه‌های نرم‌افزاری کار می‌کنم؛ از طراحی ساختار و منطق برنامه تا پیاده‌سازی و بهترکردن تجربهٔ استفاده.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects"><span data-i18n="heroPrimary">دیدن پروژه‌ها</span><span class="arrow">↙</span></a>
+            <a class="button" href="https://github.com/TahaDev24" target="_blank" rel="noopener noreferrer"><span data-i18n="heroSecondary">پروفایل GitHub</span><svg width="16" height="16" viewBox="0 0 24 24"><use href="#icon-arrow"/></svg></a>
           </div>
         </div>
-        <a href="#about" class="scroll-cue hero-scroll" data-i18n="scrollCue">برای کشف بیشتر اسکرول کن</a>
+
+        <div class="hero-specs">
+          <div class="hero-spec"><small>01 / PRIMARY LANGUAGE</small><strong>PYTHON</strong><span data-i18n="statPython">زبان اصلی</span></div>
+          <div class="hero-spec"><small>02 / FIELD</small><strong>SOFTWARE</strong><span data-i18n="statBuild">حوزه فعالیت</span></div>
+          <div class="hero-spec"><small>03 / EXPLORING</small><strong>AI / ML</strong><span data-i18n="statAi">زمینه موردعلاقه</span></div>
+        </div>
+        <a href="#about" class="scroll-cue hero-scroll" data-i18n="scrollCue">برای کاوش اسکرول کن</a>
       </div>
     </section>
 
@@ -747,10 +721,10 @@
       const translations = {
         fa: {
           skip:"رفتن به محتوای اصلی",navAbout:"درباره من",navExpertise:"حوزه‌ها",navProjects:"پروژه‌ها",navSkills:"مهارت‌ها",navContact:"ارتباط",
-          heroBadge:"PYTHON DEVELOPER / DIGITAL BUILDER",heroTitleA:"TAHA",heroTitleB:"HESARAKI",
-          heroRoleA:"توسعه‌دهنده پایتون",heroRoleB:"توسعه نرم‌افزار و ابزارهای دیجیتال",
-          heroDescription:"طراحی و پیاده‌سازی ابزارهای کاربردی، بات‌ها و سیستم‌های نرم‌افزاری؛ با تمرکز بر Python، ساختار دقیق و تجربهٔ استفاده.",
-          heroPrimary:"مشاهدهٔ پروژه‌ها",heroSecondary:"پروفایل GitHub",statPython:"فناوری اصلی",statBuild:"توسعه و ساخت",statAi:"زمینه‌های موردعلاقه",scrollCue:"برای کشف بیشتر اسکرول کن",
+          heroBadge:"پورتفولیو شخصی / توسعه نرم‌افزار",heroTitleA:"ایده‌ها را به",heroTitleB:"نرم‌افزار تبدیل می‌کنم.",
+          heroRoleA:"توسعه‌دهنده پایتون",heroRoleB:"سازنده محصولات نرم‌افزاری",
+          heroDescription:"روی ساخت ابزارهای کاربردی، بات‌ها و پروژه‌های نرم‌افزاری کار می‌کنم؛ از طراحی ساختار و منطق برنامه تا پیاده‌سازی و بهترکردن تجربهٔ استفاده.",
+          heroPrimary:"دیدن پروژه‌ها",heroSecondary:"پروفایل GitHub",statPython:"زبان اصلی",statBuild:"حوزه فعالیت",statAi:"زمینه موردعلاقه",scrollCue:"برای کشف بیشتر اسکرول کن",
           aboutTitle:'ساختن؛ <span class="accent">نه فقط نوشتن کد.</span>',aboutIntro:"برنامه‌نویسی برای من راهی برای تبدیل فکرها به ابزارها و تجربه‌های واقعی است.",
           aboutQuote:"از یک ایدهٔ ساده شروع کن؛ با ساختن، آزمایش کن و بهترش کن.",
           aboutText1:"من طاها حصارکی هستم؛ توسعه‌دهنده‌ای با تمرکز اصلی بر Python و ساخت پروژه‌های نرم‌افزاری. به طراحی ساختار برنامه، منطق چندبخشی، بات‌ها، ابزارهای کاربردی و مدیریت داده علاقه دارم.",
@@ -779,10 +753,10 @@
         },
         en: {
           skip:"Skip to main content",navAbout:"About",navExpertise:"Focus",navProjects:"Projects",navSkills:"Skills",navContact:"Contact",
-          heroBadge:"PYTHON DEVELOPER / SOFTWARE DEVELOPMENT",heroTitleA:"TAHA",heroTitleB:"HESARAKI",
-          heroRoleA:"Python Developer",heroRoleB:"Software & Digital Tools",
-          heroDescription:"Designing and building practical tools, bots, and software systems, with a focus on Python, clear architecture, and useful experiences.",
-          heroPrimary:"View Projects",heroSecondary:"GitHub Profile",statPython:"Primary technology",statBuild:"Building focus",statAi:"Areas of interest",scrollCue:"SCROLL TO EXPLORE",
+          heroBadge:"PERSONAL PORTFOLIO / SOFTWARE DEVELOPMENT",heroTitleA:"I turn ideas into",heroTitleB:"software.",
+          heroRoleA:"Python Developer",heroRoleB:"Software Product Builder",
+          heroDescription:"I work on practical tools, bots, and software projects — from designing program structure and logic to implementation and improving the user experience.",
+          heroPrimary:"Explore My Work",heroSecondary:"GitHub Profile",statPython:"Primary language",statBuild:"Main field",statAi:"Area of interest",scrollCue:"SCROLL TO EXPLORE",
           aboutTitle:'Build things. <span class="accent">Not just lines of code.</span>',aboutIntro:"Programming is how I turn ideas into useful tools and real experiences.",
           aboutQuote:"Start with a simple idea. Build it, test it, and make it better.",
           aboutText1:"I’m Taha Hesaraki, a developer focused primarily on Python and software projects. I enjoy program architecture, multi-part logic, bots, practical tools, and data management.",
