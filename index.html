@@ -334,24 +334,24 @@
     .hero-aura{position:absolute;z-index:-1;pointer-events:none;border-radius:50%;filter:blur(2px)}
     .hero-aura-one{width:650px;height:420px;top:2%;inset-inline-start:5%;background:radial-gradient(ellipse,rgba(111,75,231,.2),transparent 70%)}
     .hero-aura-two{width:660px;height:300px;bottom:-10%;inset-inline-end:0;background:radial-gradient(ellipse,rgba(33,173,221,.11),transparent 70%)}
-    .hero-open{position:relative;z-index:1;max-width:1200px;text-align:start}
-    .hero-open-label{display:flex;align-items:center;justify-content:flex-start;gap:12px;color:#8b98bb;font:9px Arial,sans-serif;letter-spacing:2.1px}
+    .hero-open{position:relative;z-index:1;max-width:1200px;text-align:left;direction:ltr}
+    .hero-open-label{display:flex;align-items:center;justify-content:flex-start;direction:ltr;gap:12px;color:#8b98bb;font:9px Arial,sans-serif;letter-spacing:2.1px}
     .hero-open-label i{width:5px;height:5px;border-radius:50%;background:var(--cyan);box-shadow:0 0 12px var(--cyan)}
-    .hero-open-content{display:block;max-width:900px;padding:38px 0 34px;text-align:start}
+    .hero-open-content{display:block;max-width:900px;padding:38px 0 34px;text-align:left;direction:ltr}
     .hero--identity .hero-overline{margin:0 0 15px;color:#91a0c5;font:700 10px Arial,sans-serif;letter-spacing:3px;direction:ltr;text-align:start}
-    .hero-statement{display:flex;flex-direction:column;align-items:flex-start;gap:0;margin:0;font-size:clamp(43px,6.1vw,76px);font-weight:900;line-height:1.35;letter-spacing:-2px;text-align:start}
-    .hero-statement>span{color:#f3f5ff}
-    .hero-statement>strong{font-weight:900;background:linear-gradient(100deg,#a56eff 5%,#7892ff 51%,#42d9e7 95%);-webkit-background-clip:text;background-clip:text;color:transparent}
-    .hero--identity .hero-role{justify-content:flex-start;gap:13px;margin:20px 0 0;color:#e4e9ff;font-size:15px;font-weight:700;flex-wrap:wrap}
+    .hero-statement{display:flex;flex-direction:column;align-items:flex-start;direction:ltr;gap:0;margin:0;font-size:clamp(43px,6.1vw,76px);font-weight:900;line-height:1.35;letter-spacing:-2px;text-align:start}
+    .hero-statement>span{color:#f3f5ff;direction:rtl;text-align:left;width:100%}
+    .hero-statement>strong{direction:rtl;text-align:left;width:100%;font-weight:900;background:linear-gradient(100deg,#a56eff 5%,#7892ff 51%,#42d9e7 95%);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .hero--identity .hero-role{direction:ltr;justify-content:flex-start;gap:13px;margin:20px 0 0;color:#e4e9ff;font-size:15px;font-weight:700;flex-wrap:wrap}
     .hero--identity .hero-role i{display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--cyan);box-shadow:0 0 12px var(--cyan)}
-    .hero--identity .hero-description{max-width:730px;margin:17px 0 0;color:#aab5d2;font-size:14px;line-height:2.15;text-align:start}
+    .hero--identity .hero-description{direction:rtl;max-width:730px;margin:17px 0 0;color:#aab5d2;font-size:14px;line-height:2.15;text-align:start}
     .hero--identity .hero-actions{justify-content:flex-start;margin-top:27px}
     .hero-specs{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));max-width:780px;margin:12px 0 0;padding-top:20px;border-top:1px solid rgba(158,174,255,.14)}
-    .hero-spec{display:flex;flex-direction:column;align-items:flex-start;gap:5px;padding:0 18px;text-align:start;border-inline-start:1px solid rgba(158,174,255,.12)}
+    .hero-spec{display:flex;flex-direction:column;align-items:flex-start;direction:ltr;gap:5px;padding:0 18px;text-align:start;border-inline-start:1px solid rgba(158,174,255,.12)}
     .hero-spec:first-child{border-inline-start:0;padding-inline-start:0}
     .hero-spec small{color:#7482a6;font:8px Arial,sans-serif;letter-spacing:1.35px}
     .hero-spec strong{color:#e6ebff;font:800 13px Arial,sans-serif;letter-spacing:1.7px}
-    .hero-spec span{color:#8996b6;font-size:10px}
+    .hero-spec span{direction:rtl;text-align:left;color:#8996b6;font-size:10px}
     .hero-scroll{justify-content:flex-start;margin:25px 0 0;width:max-content}
     @media(max-width:780px){
       .hero.hero--identity{padding:66px 0 42px}
