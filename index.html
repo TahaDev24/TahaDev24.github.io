@@ -328,63 +328,55 @@
       .reveal{opacity:1;transform:none}
     }
   
-    /* === Open, centered hero — no enclosing card === */
-    .hero.hero--identity{min-height:0;padding:72px 0 42px;position:relative;isolation:isolate;overflow:hidden}
-    .hero--identity:before{width:min(980px,95vw);height:min(980px,95vw);inset:47% auto auto 50%;transform:translate(-50%,-50%);border:1px solid rgba(126,125,255,.105);box-shadow:0 0 0 68px rgba(104,102,255,.018),0 0 0 138px rgba(60,200,234,.012)}
+    /* === Bedrouk-inspired editorial hero: name, statement, left/right aligned === */
+    .hero.hero--identity{min-height:0;padding:92px 0 62px;position:relative;isolation:isolate;overflow:hidden}
+    .hero--identity:before{width:min(980px,90vw);height:min(760px,85vw);inset:48% 3% auto auto;transform:translateY(-50%);border:1px solid rgba(126,125,255,.12);border-radius:48%;box-shadow:0 0 0 54px rgba(104,102,255,.025),0 0 0 112px rgba(60,200,234,.014);transform:translateY(-50%) rotate(-12deg)}
     .hero-aura{position:absolute;z-index:-1;pointer-events:none;border-radius:50%;filter:blur(2px)}
-    .hero-aura-one{width:620px;height:370px;top:0;left:50%;transform:translateX(-50%);background:radial-gradient(ellipse,rgba(111,75,231,.18),transparent 70%)}
-    .hero-aura-two{width:660px;height:310px;bottom:0;left:50%;transform:translateX(-50%);background:radial-gradient(ellipse,rgba(33,173,221,.105),transparent 70%)}
-    .hero-open{position:relative;z-index:1;max-width:1120px;text-align:center}
-    .hero-open-label{display:flex;align-items:center;justify-content:center;gap:12px;color:#7f8caf;font:9px Arial,sans-serif;letter-spacing:2.6px;direction:ltr}
+    .hero-aura-one{width:650px;height:420px;top:2%;inset-inline-start:5%;background:radial-gradient(ellipse,rgba(111,75,231,.2),transparent 70%)}
+    .hero-aura-two{width:660px;height:300px;bottom:-10%;inset-inline-end:0;background:radial-gradient(ellipse,rgba(33,173,221,.11),transparent 70%)}
+    .hero-open{position:relative;z-index:1;max-width:1200px;text-align:start}
+    .hero-open-label{display:flex;align-items:center;justify-content:flex-start;gap:12px;color:#8b98bb;font:9px Arial,sans-serif;letter-spacing:2.1px}
     .hero-open-label i{width:5px;height:5px;border-radius:50%;background:var(--cyan);box-shadow:0 0 12px var(--cyan)}
-    .hero-open-content{display:flex;flex-direction:column;align-items:center;padding:35px 0 32px}
-    .hero-emblem{width:78px;height:78px;position:relative;display:grid;place-items:center;margin:0 auto 28px;border:0;border-radius:50%;background:radial-gradient(circle,rgba(101,83,205,.27),rgba(8,15,37,.08) 68%,transparent 70%);box-shadow:0 0 42px rgba(116,91,255,.13),inset 0 0 24px rgba(98,81,210,.08)}
-    .hero-emblem>span{font:900 28px/1 Arial,sans-serif;letter-spacing:-2px;color:#f7f8ff;text-shadow:0 0 20px rgba(160,131,255,.8)}
-    .hero-emblem-orbit{position:absolute;inset:-10px;border:1px solid rgba(69,215,237,.37);border-radius:50%;transform:rotate(31deg) scaleY(.66)}
-    .hero-emblem-orbit.orbit-b{inset:-19px;border-color:rgba(158,105,255,.38);transform:rotate(-28deg) scaleY(.56)}
-    .hero-emblem-dot{position:absolute;width:6px;height:6px;top:0;right:13px;border-radius:50%;background:var(--cyan);box-shadow:0 0 12px var(--cyan)}
-    .hero-emblem-dot.dot-b{top:auto;right:auto;left:4px;bottom:11px;background:var(--purple);box-shadow:0 0 12px var(--purple)}
-    .hero--identity .eyebrow{margin-top:0}
-    .hero--identity .hero-overline{margin:21px 0 12px;color:#7f8caf;font:700 9px Arial,sans-serif;letter-spacing:3.3px;direction:ltr}
-    .hero-statement{display:flex;flex-direction:column;align-items:center;gap:0;margin:0;font-size:clamp(43px,6.2vw,72px);font-weight:900;line-height:1.42;letter-spacing:-2.2px;text-align:center}
+    .hero-open-content{display:block;max-width:900px;padding:38px 0 34px;text-align:start}
+    .hero--identity .hero-overline{margin:0 0 15px;color:#91a0c5;font:700 10px Arial,sans-serif;letter-spacing:3px;direction:ltr;text-align:start}
+    .hero-statement{display:flex;flex-direction:column;align-items:flex-start;gap:0;margin:0;font-size:clamp(43px,6.1vw,76px);font-weight:900;line-height:1.35;letter-spacing:-2px;text-align:start}
     .hero-statement>span{color:#f3f5ff}
     .hero-statement>strong{font-weight:900;background:linear-gradient(100deg,#a56eff 5%,#7892ff 51%,#42d9e7 95%);-webkit-background-clip:text;background-clip:text;color:transparent}
-    .hero--identity .hero-role{justify-content:center;gap:13px;margin:20px 0 0;color:#e4e9ff;font-size:15px;font-weight:700;flex-wrap:wrap}
+    .hero--identity .hero-role{justify-content:flex-start;gap:13px;margin:20px 0 0;color:#e4e9ff;font-size:15px;font-weight:700;flex-wrap:wrap}
     .hero--identity .hero-role i{display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--cyan);box-shadow:0 0 12px var(--cyan)}
-    .hero--identity .hero-description{max-width:730px;margin:17px auto 0;color:#aab5d2;font-size:13px;line-height:2.2;text-align:center}
-    .hero--identity .hero-actions{justify-content:center;margin-top:27px}
-    .hero-specs{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));max-width:780px;margin:7px auto 0;padding-top:22px;border-top:1px solid rgba(158,174,255,.14)}
-    .hero-spec{display:flex;flex-direction:column;align-items:center;gap:5px;padding:0 14px;text-align:center;border-inline-start:1px solid rgba(158,174,255,.12)}
-    .hero-spec:first-child{border-inline-start:0}
-    .hero-spec small{color:#7482a6;font:8px Arial,sans-serif;letter-spacing:1.55px}
+    .hero--identity .hero-description{max-width:730px;margin:17px 0 0;color:#aab5d2;font-size:14px;line-height:2.15;text-align:start}
+    .hero--identity .hero-actions{justify-content:flex-start;margin-top:27px}
+    .hero-specs{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));max-width:780px;margin:12px 0 0;padding-top:20px;border-top:1px solid rgba(158,174,255,.14)}
+    .hero-spec{display:flex;flex-direction:column;align-items:flex-start;gap:5px;padding:0 18px;text-align:start;border-inline-start:1px solid rgba(158,174,255,.12)}
+    .hero-spec:first-child{border-inline-start:0;padding-inline-start:0}
+    .hero-spec small{color:#7482a6;font:8px Arial,sans-serif;letter-spacing:1.35px}
     .hero-spec strong{color:#e6ebff;font:800 13px Arial,sans-serif;letter-spacing:1.7px}
     .hero-spec span{color:#8996b6;font-size:10px}
-    .hero-scroll{justify-content:center;margin:25px auto 0;width:max-content}
+    .hero-scroll{justify-content:flex-start;margin:25px 0 0;width:max-content}
     @media(max-width:780px){
-      .hero.hero--identity{padding:53px 0 32px}
-      .hero-open-content{padding:30px 0 27px}
-      .hero-statement{font-size:clamp(38px,7vw,58px);letter-spacing:-1.6px}
+      .hero.hero--identity{padding:66px 0 42px}
+      .hero-open-content{padding:31px 0 27px}
+      .hero-statement{font-size:clamp(38px,7vw,58px);letter-spacing:-1.5px}
       .hero--identity .hero-role{font-size:13px}
       .hero--identity .hero-description{max-width:600px;font-size:12px}
-      .hero-spec small{font-size:7px;letter-spacing:1px}
+      .hero-spec small{font-size:7px;letter-spacing:.8px}
       .hero-spec strong{font-size:11px;letter-spacing:1px}
     }
     @media(max-width:500px){
-      .hero.hero--identity{padding:39px 0 27px}
-      .hero-open-label{font-size:7px;letter-spacing:1.4px;gap:8px}
-      .hero-open-content{padding:26px 0 24px}
-      .hero-emblem{width:68px;height:68px;margin-bottom:24px}
-      .hero-emblem>span{font-size:25px}
-      .hero--identity .hero-overline{font-size:7px;letter-spacing:2px;margin:17px 0 10px}
-      .hero-statement{font-size:clamp(34px,9vw,45px);letter-spacing:-1.2px;line-height:1.55}
-      .hero--identity .hero-role{margin-top:15px;gap:9px;font-size:11px}
-      .hero--identity .hero-description{font-size:11px;line-height:2.05;margin-top:13px}
-      .hero--identity .hero-actions{width:100%;gap:8px;margin-top:21px}
-      .hero--identity .hero-actions .button{flex:1;padding-inline:10px;justify-content:center;gap:9px}
-      .hero-specs{padding-top:16px}
-      .hero-spec{padding:0 5px;gap:4px}
-      .hero-spec small{font-size:6px;letter-spacing:.55px}
-      .hero-spec strong{font-size:9px;letter-spacing:.4px}
+      .hero.hero--identity{padding:49px 0 32px}
+      .hero-open-label{font-size:7px;letter-spacing:1.1px;gap:8px}
+      .hero-open-content{padding:27px 0 24px}
+      .hero--identity .hero-overline{font-size:7px;letter-spacing:1.8px;margin-bottom:12px}
+      .hero-statement{font-size:clamp(33px,8.7vw,45px);letter-spacing:-1px;line-height:1.55}
+      .hero--identity .hero-role{margin-top:14px;gap:9px;font-size:11px}
+      .hero--identity .hero-description{font-size:11px;line-height:2.05;margin-top:12px}
+      .hero--identity .hero-actions{width:100%;gap:8px;margin-top:20px;justify-content:flex-start}
+      .hero--identity .hero-actions .button{padding-inline:11px;gap:8px}
+      .hero-specs{padding-top:15px}
+      .hero-spec{padding:0 8px;gap:4px}
+      .hero-spec:first-child{padding-inline-start:0}
+      .hero-spec small{font-size:6px;letter-spacing:.3px}
+      .hero-spec strong{font-size:9px;letter-spacing:.3px}
       .hero-spec span{font-size:8px}
       .hero-scroll{margin-top:19px}
     }
@@ -449,18 +441,8 @@
       <div class="hero-aura hero-aura-one" aria-hidden="true"></div>
       <div class="hero-aura hero-aura-two" aria-hidden="true"></div>
       <div class="hero-open container">
-        <div class="hero-open-label"><span>TAHA HESARAKI</span><i></i><span>SOFTWARE / PYTHON</span></div>
-
+        <div class="hero-open-label"><span data-i18n="heroBadge">خوش آمدید به دنیای من</span><i></i><span>TAHA HESARAKI</span></div>
         <div class="hero-open-content reveal">
-          <div class="hero-emblem" aria-hidden="true">
-            <span>TH</span>
-            <i class="hero-emblem-orbit orbit-a"></i>
-            <i class="hero-emblem-orbit orbit-b"></i>
-            <b class="hero-emblem-dot dot-a"></b>
-            <b class="hero-emblem-dot dot-b"></b>
-          </div>
-
-          <div class="eyebrow"><span class="eyebrow-dot"></span><span data-i18n="heroBadge">پورتفولیو شخصی / توسعه نرم‌افزار</span></div>
           <p class="hero-overline" data-i18n="heroOverline">TAHA HESARAKI / SOFTWARE &amp; PYTHON</p>
           <h1 class="hero-statement">
             <span data-i18n="heroTitleA">ایده‌ها را به</span>
@@ -476,7 +458,6 @@
             <a class="button" href="https://github.com/TahaDev24" target="_blank" rel="noopener noreferrer"><span data-i18n="heroSecondary">پروفایل GitHub</span><svg width="16" height="16" viewBox="0 0 24 24"><use href="#icon-arrow"/></svg></a>
           </div>
         </div>
-
         <div class="hero-specs">
           <div class="hero-spec"><small>01 / PRIMARY LANGUAGE</small><strong>PYTHON</strong><span data-i18n="statPython">زبان اصلی</span></div>
           <div class="hero-spec"><small>02 / FIELD</small><strong>SOFTWARE</strong><span data-i18n="statBuild">حوزه فعالیت</span></div>
@@ -486,7 +467,7 @@
       </div>
     </section>
 
-    <div class="ticker" aria-label="حوزه‌های فعالیت">
+<div class="ticker" aria-label="حوزه‌های فعالیت">
       <div class="container ticker-track">
         <span>PYTHON <b>✳</b></span><span>SOFTWARE DEVELOPMENT <b>✳</b></span><span>CREATIVE TOOLS <b>✳</b></span><span>WEB EXPERIENCES <b>✳</b></span><span>AI EXPLORATION <b>✳</b></span>
       </div>
@@ -721,7 +702,7 @@
       const translations = {
         fa: {
           skip:"رفتن به محتوای اصلی",navAbout:"درباره من",navExpertise:"حوزه‌ها",navProjects:"پروژه‌ها",navSkills:"مهارت‌ها",navContact:"ارتباط",
-          heroBadge:"پورتفولیو شخصی / توسعه نرم‌افزار",heroOverline:"TAHA HESARAKI / SOFTWARE & PYTHON",heroTitleA:"ایده‌ها را به",heroTitleB:"نرم‌افزار تبدیل می‌کنم.",
+          heroBadge:"خوش آمدید به دنیای من",heroOverline:"TAHA HESARAKI / SOFTWARE & PYTHON",heroTitleA:"ایده‌ها را به",heroTitleB:"نرم‌افزار تبدیل می‌کنم.",
           heroRoleA:"توسعه‌دهنده پایتون",heroRoleB:"سازنده محصولات نرم‌افزاری",
           heroDescription:"روی ساخت ابزارهای کاربردی، بات‌ها و پروژه‌های نرم‌افزاری کار می‌کنم؛ از طراحی ساختار و منطق برنامه تا پیاده‌سازی و بهترکردن تجربهٔ استفاده.",
           heroPrimary:"دیدن پروژه‌ها",heroSecondary:"پروفایل GitHub",statPython:"زبان اصلی",statBuild:"حوزه فعالیت",statAi:"زمینه موردعلاقه",scrollCue:"برای کشف بیشتر اسکرول کن",
@@ -753,7 +734,7 @@
         },
         en: {
           skip:"Skip to main content",navAbout:"About",navExpertise:"Focus",navProjects:"Projects",navSkills:"Skills",navContact:"Contact",
-          heroBadge:"PERSONAL PORTFOLIO / SOFTWARE DEVELOPMENT",heroOverline:"TAHA HESARAKI / SOFTWARE & PYTHON",heroTitleA:"I turn ideas into",heroTitleB:"software.",
+          heroBadge:"WELCOME TO MY UNIVERSE",heroOverline:"TAHA HESARAKI / SOFTWARE & PYTHON",heroTitleA:"I turn ideas into",heroTitleB:"software.",
           heroRoleA:"Python Developer",heroRoleB:"Software Product Builder",
           heroDescription:"I work on practical tools, bots, and software projects — from designing program structure and logic to implementation and improving the user experience.",
           heroPrimary:"Explore My Work",heroSecondary:"GitHub Profile",statPython:"Primary language",statBuild:"Main field",statAi:"Area of interest",scrollCue:"SCROLL TO EXPLORE",
