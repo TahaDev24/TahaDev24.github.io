@@ -10,6 +10,8 @@
       pageTitle: "طاها حصارکی — توسعه‌دهنده پایتون",
       pageDescription: "وب‌سایت رسمی طاها حصارکی؛ معرفی پروژه‌های نرم‌افزاری، ابزارهای پایتون، مهارت‌ها و مسیر فعالیت در فناوری.",
       skip: "رفتن به محتوای اصلی",
+      mainNavigation: "ناوبری اصلی",
+      menuNavigation: "فهرست بخش‌های سایت",
       navAbout: "درباره من",
       navExpertise: "حوزه‌ها",
       navProjects: "پروژه‌ها",
@@ -104,6 +106,8 @@
       pageTitle: "Taha Hesaraki — Python Developer",
       pageDescription: "The official website of Taha Hesaraki: software projects, Python tools, skills, and work across technology.",
       skip: "Skip to main content",
+      mainNavigation: "Primary navigation",
+      menuNavigation: "Site section navigation",
       navAbout: "About",
       navExpertise: "Focus",
       navProjects: "Projects",
@@ -237,15 +241,20 @@
 
     document.title = strings.pageTitle;
     const description = $('meta[name="description"]');
+    const ogTitle = $('meta[property="og:title"]');
+    const twitterTitle = $('meta[name="twitter:title"]');
     const ogDescription = $('meta[property="og:description"]');
     const twitterDescription = $('meta[name="twitter:description"]');
     const ogLocale = $('meta[property="og:locale"]');
+    if (ogTitle) ogTitle.setAttribute("content", strings.pageTitle);
+    if (twitterTitle) twitterTitle.setAttribute("content", strings.pageTitle);
     if (description) description.setAttribute("content", strings.pageDescription);
     if (ogDescription) ogDescription.setAttribute("content", strings.pageDescription);
     if (twitterDescription) twitterDescription.setAttribute("content", strings.pageDescription);
     if (ogLocale) ogLocale.setAttribute("content", selected === "fa" ? "fa_IR" : "en_US");
 
     if (languageButton) languageButton.textContent = selected === "fa" ? "EN" : "فا";
+    if (menuButton) menuButton.setAttribute("aria-label", strings[menuButton.getAttribute("aria-expanded") === "true" ? "menuClose" : "menuOpen"]);
     if (persist) safeWrite("taha-portfolio-language", selected);
   }
 
@@ -324,7 +333,7 @@
       if (event.target === menuOverlay) closeMenu();
     });
     $$('a[href^="#"]', menuOverlay).forEach((link) => {
-      link.addEventListener("click", () => closeMenu(false));
+      link.addEventListener("click", () => closeMenu());
     });
   }
 
