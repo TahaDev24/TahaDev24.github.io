@@ -1,153 +1,360 @@
 <!doctype html>
-<html lang="fa" dir="rtl">
+<html lang="fa" dir="rtl" data-theme="dark">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#030405">
-<meta name="description" content="وب‌سایت رسمی طاها حصارکی؛ معرفی پروژه‌های برنامه‌نویسی، نرم‌افزار، پایتون و هوش مصنوعی، همراه با نمونه‌کارها و ابزارهای توسعه.">
-<meta name="google-site-verification" content="Q-YKdiDwGB5P6xea0wYC6nx39-fUan0Ve2GbuuRShiM">
-<meta property="og:type" content="website">
-<meta property="og:locale" content="fa_IR">
-<meta property="og:title" content="طاها حصارکی">
-<meta property="og:description" content="وب‌سایت رسمی طاها حصارکی؛ پروژه‌های برنامه‌نویسی، نرم‌افزار، پایتون و هوش مصنوعی.">
-<meta property="og:url" content="https://tahadev24.github.io/">
-<meta name="twitter:card" content="summary">
-<link rel="canonical" href="https://tahadev24.github.io/">
-<meta name="twitter:title" content="طاها حصارکی">
-<meta name="twitter:description" content="وب‌سایت رسمی طاها حصارکی؛ پروژه‌های برنامه‌نویسی، نرم‌افزار، پایتون و هوش مصنوعی.">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "طاها حصارکی",
-  "url": "https://tahadev24.github.io/",
-  "sameAs": [
-    "https://github.com/TahaDev24"
-  ],
-  "knowsAbout": [
-    "برنامه‌نویسی پایتون",
-    "توسعه نرم‌افزار",
-    "توسعه وب",
-    "هوش مصنوعی",
-    "یادگیری ماشین"
-  ]
-}
-</script>
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23080a0c'/%3E%3Cpath d='M13 17h38v7H36v23h-8V24H13z' fill='%23c9cdd1'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="/assets/css/site.css?v=20261123-wordmark-clean1">
-<title>طاها حصارکی</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080a0c">
+  <meta name="description" content="وب‌سایت رسمی طاها حصارکی؛ معرفی پروژه‌های نرم‌افزاری، ابزارهای پایتون، مهارت‌ها و مسیر فعالیت در فناوری.">
+  <meta name="google-site-verification" content="Q-YKdiDwGB5P6xea0wYC6nx39-fUan0Ve2GbuuRShiM">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fa_IR">
+  <meta property="og:title" content="طاها حصارکی — توسعه‌دهنده پایتون">
+  <meta property="og:description" content="وب‌سایت رسمی طاها حصارکی؛ پروژه‌های نرم‌افزاری، ابزارهای پایتون و فناوری.">
+  <meta property="og:url" content="https://tahadev24.github.io/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="طاها حصارکی — توسعه‌دهنده پایتون">
+  <meta name="twitter:description" content="وب‌سایت رسمی طاها حصارکی؛ پروژه‌های نرم‌افزاری، ابزارهای پایتون و فناوری.">
+  <link rel="canonical" href="https://tahadev24.github.io/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "طاها حصارکی",
+    "url": "https://tahadev24.github.io/",
+    "sameAs": ["https://github.com/TahaDev24"],
+    "knowsAbout": [
+      "برنامه‌نویسی پایتون",
+      "توسعه نرم‌افزار",
+      "توسعه وب",
+      "هوش مصنوعی",
+      "یادگیری ماشین",
+      "پایگاه داده",
+      "خودکارسازی"
+    ]
+  }
+  </script>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23080a0c'/%3E%3Cpath d='M13 17h38v7H36v23h-8V24H13z' fill='%23c9cdd1'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/assets/css/portfolio.css?v=20261207-1">
+  <title>طاها حصارکی — توسعه‌دهنده پایتون</title>
 </head>
 <body>
-<div class="ambient" aria-hidden="true"></div>
-<canvas id="silver-field" aria-hidden="true"></canvas>
-<div id="progress" aria-hidden="true"></div>
-<header class="site-header">
-  <div class="wrap nav">
-    <a class="brand" href="#home" aria-label="طاها حصارکی"><span class="brand-symbol" aria-hidden="true">T<span>H</span></span><span class="brand-name">طاها حصارکی</span></a>
-    <nav class="nav-links" id="primary-navigation" aria-label="ناوبری اصلی">
-      <a href="#about">درباره من</a><a href="#expertise">تخصص‌ها</a><a href="#projects">پروژه‌ها</a><a href="#tools">ابزارها</a><a href="#contact">ارتباط</a>
-    </nav>
-    <div class="nav-actions">
-      <a class="github-link" href="https://github.com/TahaDev24" target="_blank" rel="noopener noreferrer">GITHUB <span>↗</span></a>
-      <button class="menu-toggle" type="button" aria-label="باز کردن منو" aria-expanded="false" aria-controls="primary-navigation"><span aria-hidden="true">☰</span></button>
+  <a class="skip-link" href="#main" data-i18n="skip">رفتن به محتوای اصلی</a>
+  <div class="page-progress" aria-hidden="true"><span id="scroll-progress"></span></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="Taha Hesaraki">
+        <span class="brand-mark" aria-hidden="true">TH</span>
+        <span class="brand-copy">
+          <strong>TAHA HESARAKI</strong>
+          <small>PERSONAL PORTFOLIO</small>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" id="desktop-navigation" aria-label="ناوبری اصلی" data-i18n-aria="navAbout">
+        <a href="#about" data-i18n="navAbout">درباره من</a>
+        <a href="#expertise" data-i18n="navExpertise">حوزه‌ها</a>
+        <a href="#projects" data-i18n="navProjects">پروژه‌ها</a>
+        <a href="#tools" data-i18n="navTools">ابزارها</a>
+        <a href="#skills" data-i18n="navSkills">فناوری‌ها</a>
+        <a href="#contact" data-i18n="navContact">ارتباط</a>
+      </nav>
+
+      <div class="header-controls">
+        <button class="control-button language-button" id="language-toggle" type="button" aria-label="تغییر زبان به انگلیسی" data-i18n-aria="languageLabel" title="Switch language">EN</button>
+        <button class="control-button theme-button" id="theme-toggle" type="button" aria-label="فعال‌کردن تم روشن" title="Toggle theme">☼</button>
+        <button class="control-button menu-button" id="menu-toggle" type="button" aria-label="باز کردن منو" aria-expanded="false" aria-controls="menu-overlay" data-i18n-aria="menuOpen">
+          <span class="menu-glyph" aria-hidden="true"><i></i><i></i><i></i></span>
+        </button>
+      </div>
     </div>
+  </header>
+
+  <div class="menu-overlay" id="menu-overlay" aria-hidden="true">
+    <section class="menu-surface" role="dialog" aria-modal="true" aria-labelledby="menu-title" tabindex="-1">
+      <div class="menu-main">
+        <div class="menu-topline">
+          <span data-i18n="menuEyebrow">NAVIGATION / 00</span>
+          <button class="menu-close" id="menu-close" type="button" aria-label="بستن منو" data-i18n-aria="menuClose">×</button>
+        </div>
+        <h2 class="menu-title" id="menu-title" data-i18n="menuTitle">به بخش موردنظرت برو.</h2>
+        <nav class="menu-links" aria-label="فهرست بخش‌های سایت">
+          <a href="#about"><span>01</span><strong data-i18n="navAbout">درباره من</strong><b>↗</b></a>
+          <a href="#expertise"><span>02</span><strong data-i18n="navExpertise">حوزه‌ها</strong><b>↗</b></a>
+          <a href="#projects"><span>03</span><strong data-i18n="navProjects">پروژه‌ها</strong><b>↗</b></a>
+          <a href="#tools"><span>04</span><strong data-i18n="navTools">ابزارها</strong><b>↗</b></a>
+          <a href="#skills"><span>05</span><strong data-i18n="navSkills">فناوری‌ها</strong><b>↗</b></a>
+          <a href="#contact"><span>06</span><strong data-i18n="navContact">ارتباط</strong><b>↗</b></a>
+        </nav>
+      </div>
+      <aside class="menu-aside">
+        <div class="menu-aside-mark" aria-hidden="true">TH</div>
+        <p data-i18n="menuAside">فضای معرفی پروژه‌ها، ابزارها و مسیر ساخت نرم‌افزار.</p>
+        <a class="menu-github" href="https://github.com/TahaDev24" target="_blank" rel="noopener noreferrer">
+          <strong data-i18n="menuGithub">مشاهده پروفایل GitHub</strong><span>↗</span>
+        </a>
+      </aside>
+    </section>
   </div>
-</header>
-<main>
-  <section class="hero wrap hero-typographic" id="home">
-    <div class="hero-identity">
-      <div class="hero-name-wrap">
-        <h1 class="hero-name" aria-label="Taha Hesaraki"><span class="hero-name-first">TAHA</span><span class="hero-name-last">HESARAKI</span></h1>
+
+  <main id="main">
+    <section class="hero-section" id="home">
+      <div class="container hero-layout">
+        <div class="hero-copy reveal">
+          <div class="eyebrow"><span class="eyebrow-dot"></span><span data-i18n="heroBadge">پورتفولیو شخصی / توسعه نرم‌افزار</span></div>
+          <p class="hero-overline" data-i18n="heroOverline">TAHA HESARAKI / SOFTWARE &amp; PYTHON</p>
+          <h1 class="hero-title">
+            <span class="hero-title-main" data-i18n="heroHeadline">ایده‌ها را به نرم‌افزار تبدیل می‌کنم.</span>
+            <span class="hero-title-en">TAHA HESARAKI</span>
+          </h1>
+          <div class="hero-role">
+            <span data-i18n="heroRole">توسعه‌دهنده پایتون</span><b>·</b><span data-i18n="heroRoleSecond">سازنده محصولات نرم‌افزاری</span>
+          </div>
+          <p class="hero-description" data-i18n="heroDescription">روی ساخت ابزارهای کاربردی، بات‌ها و پروژه‌های نرم‌افزاری کار می‌کنم؛ از طراحی ساختار و منطق برنامه تا پیاده‌سازی و بهترکردن تجربهٔ استفاده.</p>
+          <div class="hero-actions">
+            <a class="action-link primary" href="#projects"><span data-i18n="heroProjects">دیدن پروژه‌ها</span><span class="arrow">↙</span></a>
+            <a class="action-link" href="https://github.com/TahaDev24" target="_blank" rel="noopener noreferrer"><span data-i18n="heroGithub">پروفایل GitHub</span><span class="arrow">↗</span></a>
+          </div>
+          <div class="hero-facts">
+            <div class="hero-fact"><b>PYTHON</b><span data-i18n="heroFactOne">زبان اصلی</span></div>
+            <div class="hero-fact"><b>SOFTWARE</b><span data-i18n="heroFactTwo">حوزه فعالیت</span></div>
+            <div class="hero-fact"><b>AI / ML</b><span data-i18n="heroFactThree">زمینه موردعلاقه</span></div>
+          </div>
+        </div>
+
+        <div class="hero-art reveal delay-1" aria-hidden="true">
+          <span class="art-coordinate top" data-i18n="artTop">IDENTITY / TH-001</span>
+          <div class="orb-wrap">
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"><i class="orbit-dot"></i></div>
+            <div class="orb"><span class="orb-monogram">TH</span></div>
+          </div>
+          <span class="art-coordinate bottom" data-i18n="artBottom">PYTHON · SOFTWARE · AI</span>
+          <span class="art-vertical" data-i18n="artSide">BUILD / ITERATE</span>
+        </div>
       </div>
-      <div class="hero-divider"><span></span><i></i><span></span></div>
-      <div class="hero-role">توسعه‌دهنده پایتون <b>·</b> سازنده محصولات نرم‌افزاری</div>
-      <p class="hero-description">ساختن، آزمایش‌کردن و بهترکردن؛ از ایده تا محصول. اینجا فضای کارهای من در برنامه‌نویسی، سیستم‌های نرم‌افزاری و هوش مصنوعی است.</p>
-      <div class="hero-actions">
-        <a class="action primary" href="#projects">مشاهده پروژه‌ها <span class="arrow">↙</span></a>
-        <a class="action ghost" href="https://github.com/TahaDev24" target="_blank" rel="noopener noreferrer">پروفایل GitHub <span class="arrow">↗</span></a>
+      <div class="container"><a class="scroll-note" href="#about" data-i18n="heroScroll">برای کاوش اسکرول کن</a></div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div>
+            <div class="section-number"><span>01</span> / ABOUT</div>
+            <h2 class="section-title" data-i18n="aboutTitle">درباره من</h2>
+          </div>
+          <p class="section-description" data-i18n="aboutDescription">نگاهی به رویکردم در برنامه‌نویسی و تبدیل ایده‌ها به پروژه‌های واقعی.</p>
+        </div>
+        <div class="about-layout">
+          <div class="about-statement reveal">
+            <small data-i18n="aboutLabel">A PRINCIPLE I BUILD BY</small>
+            <strong data-i18n="aboutQuote">ساختن، آزمایش‌کردن و بهترکردن؛ از ایده تا محصول.</strong>
+            <span>TH / 001</span>
+          </div>
+          <div class="about-copy reveal delay-1">
+            <p data-i18n="aboutParagraphOne">من طاها حصارکی هستم؛ توسعه‌دهنده‌ای با تمرکز اصلی بر Python و ساخت راهکارهای نرم‌افزاری. در پروژه‌هایم با پایگاه داده، APIها، بات‌ها، ابزارهای توسعه و برنامه‌های کاربردی کار می‌کنم.</p>
+            <p data-i18n="aboutParagraphTwo">هوش مصنوعی و یادگیری ماشین از حوزه‌های موردعلاقه‌ام هستند. یادگیری را با آزمایش و ساخت پروژه جلو می‌برم و تلاش می‌کنم هر خروجی، ساختار روشن و کاربرد مشخصی داشته باشد.</p>
+            <div class="about-tags">
+              <span>PYTHON</span><span>SOFTWARE</span><span>AI / ML</span><span>DATABASES</span><span>WEB</span><span>AUTOMATION</span>
+            </div>
+          </div>
+        </div>
       </div>
-      <div class="hero-signature"><span>PYTHON</span><i></i><span>SOFTWARE</span><i></i><span>AI SYSTEMS</span></div>
-    </div>
-    <div class="hero-tech-visual" aria-hidden="true">
-      <div class="tech-visual-grid"></div>
-      <div class="tech-visual-cross cross-one"></div><div class="tech-visual-cross cross-two"></div>
-      <div class="reactor">
-        <div class="reactor-halo"></div>
-        <div class="reactor-ring ring-outer"></div>
-        <div class="reactor-ring ring-middle"></div>
-        <div class="reactor-ring ring-inner"></div>
-        <div class="reactor-orbit orbit-one"><i></i></div>
-        <div class="reactor-orbit orbit-two"><i></i></div>
-        <div class="reactor-core"><span>TH</span><i></i></div>
-        <span class="reactor-coordinate coordinate-one">35°41' N</span>
-        <span class="reactor-coordinate coordinate-two">51°25' E</span>
-        <span class="reactor-coordinate coordinate-three">SYSTEM / 001</span>
+    </section>
+
+    <section class="section" id="expertise">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div>
+            <div class="section-number"><span>02</span> / WHAT I DO</div>
+            <h2 class="section-title" data-i18n="expertiseTitle">حوزه‌های فعالیت</h2>
+          </div>
+          <p class="section-description" data-i18n="expertiseDescription">زمینه‌هایی که در پروژه‌ها و آزمایش‌های فنی دنبال می‌کنم.</p>
+        </div>
+        <div class="expertise-grid">
+          <article class="expertise-card reveal">
+            <div class="expertise-head"><span>01 / DEVELOPMENT</span><b>↗</b></div>
+            <div class="expertise-icon">PY<span>_</span></div>
+            <h3 data-i18n="expertiseOneTitle">توسعه نرم‌افزار</h3>
+            <p data-i18n="expertiseOneText">ساخت ابزارها، برنامه‌های کاربردی، بات‌ها و ساختارهای ماژولار با تمرکز بر Python.</p>
+          </article>
+          <article class="expertise-card reveal delay-1">
+            <div class="expertise-head"><span>02 / INTELLIGENCE</span><b>↗</b></div>
+            <div class="expertise-icon">AI<span>/</span>ML</div>
+            <h3 data-i18n="expertiseTwoTitle">هوش مصنوعی و یادگیری ماشین</h3>
+            <p data-i18n="expertiseTwoText">کاوش مدل‌ها، کار با داده و آشنایی عملی با روش‌های ساخت ابزارهای هوشمند.</p>
+          </article>
+          <article class="expertise-card reveal delay-2">
+            <div class="expertise-head"><span>03 / WEB &amp; SYSTEMS</span><b>↗</b></div>
+            <div class="expertise-icon">WEB<span>+</span></div>
+            <h3 data-i18n="expertiseThreeTitle">توسعه وب و خودکارسازی</h3>
+            <p data-i18n="expertiseThreeText">ساخت تجربه‌های تعاملی وب، اتصال سرویس‌ها و ساده‌سازی کارهای تکراری.</p>
+          </article>
+        </div>
       </div>
-      <div class="visual-index"><span>01</span><i></i><span>IDENTITY CORE</span></div>
-    </div>
-    <a class="scroll-cue" href="#about" aria-label="رفتن به بخش درباره من"><span>SCROLL TO EXPLORE</span><i></i></a>
-  </section>
+    </section>
 
-  <div class="marquee" aria-label="حوزه‌های فعالیت"><div class="marquee-track" aria-hidden="true">
-    <span>SOFTWARE DEVELOPMENT</span><i>✳</i><span>PYTHON</span><i>✳</i><span>ARTIFICIAL INTELLIGENCE</span><i>✳</i><span>SYSTEMS &amp; SECURITY</span><i>✳</i><span>WEB TECHNOLOGIES</span><i>✳</i>
-    <span>SOFTWARE DEVELOPMENT</span><i>✳</i><span>PYTHON</span><i>✳</i><span>ARTIFICIAL INTELLIGENCE</span><i>✳</i><span>SYSTEMS &amp; SECURITY</span><i>✳</i><span>WEB TECHNOLOGIES</span><i>✳</i>
-  </div></div>
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div>
+            <div class="section-number"><span>03</span> / SELECTED WORK</div>
+            <h2 class="section-title" data-i18n="projectsTitle">پروژه‌های منتخب</h2>
+          </div>
+          <p class="section-description" data-i18n="projectsDescription">نمونه‌هایی از پروژه‌های نرم‌افزاری و ابزارهایی که روی آن‌ها کار کرده‌ام.</p>
+        </div>
 
-  <section class="content-section" id="about"><div class="wrap">
-    <div class="section-heading reveal"><div><div class="section-index">01 / ABOUT</div><h2 class="section-title">درباره من<span class="title-mark">.</span></h2></div><p class="section-description">رویکرد من به ساخت نرم‌افزار، یادگیری فناوری و تبدیل ایده‌ها به چیزهای قابل استفاده.</p></div>
-    <div class="about-grid">
-      <div class="about-quote reveal"><div class="micro">A PRINCIPLE I BUILD BY</div><strong>ساختن، آزمایش‌کردن و بهترکردن؛<br>از ایده تا محصول.</strong><div class="quote-index">TH / 001</div></div>
-      <div class="about-copy reveal delay-1">
-        <p>من طاها حصارکی هستم؛ توسعه‌دهنده‌ای علاقه‌مند به پایتون و ساخت راهکارهای نرم‌افزاری. در پروژه‌هایم با پایگاه داده، APIها، توسعه بات‌ها، ابزارهای توسعه و برنامه‌های کاربردی کار می‌کنم.</p>
-        <p>هوش مصنوعی، یادگیری ماشین، معماری سیستم‌ها و امنیت از حوزه‌هایی هستند که در آن‌ها تجربه کسب می‌کنم. برایم مهم است هر پروژه علاوه بر ظاهر مناسب، ساختار قابل نگهداری و کاربرد مشخصی داشته باشد.</p>
-        <div class="tag-list"><span>PYTHON</span><span>SOFTWARE</span><span>AI / ML</span><span>DATABASES</span><span>WEB</span><span>SYSTEMS</span></div>
+        <div class="projects-grid">
+          <article class="project-card reveal">
+            <div class="project-top"><span class="project-id">01 / NEON-OD</span><span class="project-category">BROWSER GAME</span></div>
+            <div class="project-art project-art--neon" aria-hidden="true">
+              <span class="art-readout">RHYTHM / 001</span><span class="art-ring"></span><span class="art-line"></span>
+              <strong class="art-symbol">N/O</strong><span class="art-caption">NEON OVERDRIVE</span>
+            </div>
+            <h3>NEON OVERDRIVE</h3>
+            <p class="project-description" data-i18n="projectNeonDesc">بازی پلتفرمر ریتمیک تحت وب با مناطق متعدد، موانع پویا، سیستم پیشرفت و صداهای تولیدشده در مرورگر.</p>
+            <div class="project-stack"><span class="stack-tag">HTML</span><span class="stack-tag">CSS</span><span class="stack-tag">JAVASCRIPT</span><span class="stack-tag">CANVAS</span><span class="stack-tag">WEB AUDIO</span></div>
+            <div class="project-links">
+              <a href="https://tahadev24.github.io/NEON-OVERDRIVE/" target="_blank" rel="noopener noreferrer"><span data-i18n="linkPlay">اجرای پروژه</span><b>↗</b></a>
+              <a href="https://github.com/TahaDev24/NEON-OVERDRIVE" target="_blank" rel="noopener noreferrer"><span data-i18n="linkSource">مشاهده سورس کد</span><b>↗</b></a>
+            </div>
+          </article>
+
+          <article class="project-card reveal delay-1">
+            <div class="project-top"><span class="project-id">02 / PY-SCAN</span><span class="project-category">DEVELOPER TOOL</span></div>
+            <div class="project-art project-art--scanner" aria-hidden="true">
+              <span class="art-readout">STATIC ANALYSIS</span><span class="art-ring"></span><span class="art-line"></span>
+              <strong class="art-symbol">AST<span style="font-size:.4em;vertical-align:top"> / </span>PY</strong><span class="art-caption">PYTHON SCANNER</span>
+            </div>
+            <h3>Python Scanner</h3>
+            <p class="project-description" data-i18n="projectScannerDesc">ابزار تحلیل ایستای پروژه‌های پایتون برای بررسی ساختار کد، خطاهای نحوی و الگوهای مشکوک؛ بدون اجرای کدهای بررسی‌شده.</p>
+            <div class="project-stack"><span class="stack-tag">PYTHON</span><span class="stack-tag">KIVY</span><span class="stack-tag">AST</span><span class="stack-tag">JSON</span></div>
+            <div class="project-links"><a href="https://github.com/TahaDev24/Python-Scanner" target="_blank" rel="noopener noreferrer"><span data-i18n="linkRepository">مشاهده مخزن</span><b>↗</b></a></div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-top"><span class="project-id">03 / HTML LAB</span><span class="project-category">WEB DEVELOPMENT</span></div>
+            <div class="project-art project-art--web" aria-hidden="true">
+              <span class="art-readout">INTERACTIVE / WEB</span><span class="art-ring"></span><span class="art-line"></span>
+              <strong class="art-symbol">HTML<span style="font-size:.45em"> / CSS</span></strong><span class="art-caption">HTML PROJECTS</span>
+            </div>
+            <h3>HTML Projects</h3>
+            <p class="project-description" data-i18n="projectHtmlDesc">مجموعه‌ای از پروژه‌های تعاملی و بازی‌های مرورگری؛ از مسیر اژدهای جومونگ تا بازی استراتژیک The Last Crown.</p>
+            <div class="project-stack"><span class="stack-tag">HTML</span><span class="stack-tag">CSS</span><span class="stack-tag">JAVASCRIPT</span><span class="stack-tag">CANVAS</span></div>
+            <div class="project-links"><a href="https://github.com/TahaDev24/HTML-Projects" target="_blank" rel="noopener noreferrer"><span data-i18n="linkCollection">مشاهده پروژه‌ها</span><b>↗</b></a></div>
+          </article>
+
+          <article class="project-card reveal delay-1">
+            <div class="project-top"><span class="project-id">04 / PYTHON LAB</span><span class="project-category">SOFTWARE &amp; BOTS</span></div>
+            <div class="project-art project-art--python" aria-hidden="true">
+              <span class="art-readout">AUTOMATION / DATA</span><span class="art-ring"></span><span class="art-line"></span>
+              <strong class="art-symbol">PYTHON</strong><span class="art-caption">PYTHON PROJECTS</span>
+            </div>
+            <h3>Python Projects</h3>
+            <p class="project-description" data-i18n="projectPythonDesc">مخزن پروژه‌های پایتون با تمرکز بر توسعه نرم‌افزار، بات‌ها، کار با API، پایگاه داده و خودکارسازی فرایندها.</p>
+            <div class="project-stack"><span class="stack-tag">PYTHON</span><span class="stack-tag">SQLITE</span><span class="stack-tag">API</span><span class="stack-tag">AUTOMATION</span></div>
+            <div class="project-links"><a href="https://github.com/TahaDev24/Python-Projects" target="_blank" rel="noopener noreferrer"><span data-i18n="linkRepository">مشاهده مخزن</span><b>↗</b></a></div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-top"><span class="project-id">05 / PYTHON-HUB</span><span class="project-category">PYTHON ECOSYSTEM</span></div>
+            <div class="project-art project-art--hub" aria-hidden="true">
+              <span class="art-readout">CORE / MODULES</span><span class="art-ring"></span><span class="art-line"></span>
+              <strong class="art-symbol">HUB</strong><span class="art-caption">PYTHON HUB</span>
+            </div>
+            <h3>Python Hub</h3>
+            <p class="project-description" data-i18n="projectHubDesc">ایدهٔ یک فضای یکپارچه و ماژولار برای ابزارهای اکوسیستم پایتون با هسته، افزونه‌ها، CLI، API و رابط وب؛ در مرحلهٔ توسعهٔ اولیه.</p>
+            <div class="project-stack"><span class="stack-tag">PYTHON</span><span class="stack-tag">FASTAPI</span><span class="stack-tag">CLI</span><span class="stack-tag">PLUGINS</span><span class="stack-tag">WEB</span></div>
+            <div class="project-links"><a href="https://github.com/TahaDev24/PYTHON-HUB" target="_blank" rel="noopener noreferrer"><span data-i18n="linkRepository">مشاهده مخزن</span><b>↗</b></a></div>
+          </article>
+        </div>
       </div>
-    </div>
-  </div></section>
+    </section>
 
-  <section class="content-section" id="expertise"><div class="wrap">
-    <div class="section-heading reveal"><div><div class="section-index">02 / EXPERTISE</div><h2 class="section-title">حوزه‌های تخصصی<span class="title-mark">.</span></h2></div><p class="section-description">زمینه‌هایی که روی آن‌ها کار می‌کنم و در مسیر توسعه و ساخت پروژه‌ها دنبال می‌کنم.</p></div>
-    <div class="capability-grid">
-      <article class="capability reveal"><div class="capability-top"><span>01 / DEVELOPMENT</span><b>↗</b></div><div class="capability-mark">PY<span>_</span></div><h3>توسعه نرم‌افزار</h3><p>طراحی ابزارها، برنامه‌های کاربردی، بات‌ها و ساختارهای ماژولار با پایتون.</p><div class="capability-line"></div></article>
-      <article class="capability reveal delay-1"><div class="capability-top"><span>02 / SYSTEMS</span><b>↗</b></div><div class="capability-mark">SYS<span>.</span></div><h3>سیستم و امنیت</h3><p>علاقه‌مند به زیرساخت، سرویس‌ها، مفاهیم امنیتی و شناخت بهتر نحوه کار سیستم‌ها.</p><div class="capability-line"></div></article>
-      <article class="capability reveal delay-2"><div class="capability-top"><span>03 / INTELLIGENCE</span><b>↗</b></div><div class="capability-mark">AI<span>/</span>ML</div><h3>هوش مصنوعی</h3><p>آزمایش مدل‌ها، یادگیری ماشین، کار با داده و بررسی روش‌های ساخت ابزارهای هوشمند.</p><div class="capability-line"></div></article>
-    </div>
-  </div></section>
+    <section class="section" id="tools">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div>
+            <div class="section-number"><span>04</span> / WORKSPACE</div>
+            <h2 class="section-title" data-i18n="toolsTitle">فضای کاری و ابزارها</h2>
+          </div>
+          <p class="section-description" data-i18n="toolsDescription">یک محیط مستقل برای مدیریت و سازمان‌دهی کارهای شخصی.</p>
+        </div>
+        <div class="workspace-panel reveal">
+          <div class="workspace-mark" aria-hidden="true">TH</div>
+          <div class="workspace-copy">
+            <div class="micro" data-i18n="toolsLabel">TAHA HESARAKI / PERSONAL WORKSPACE</div>
+            <h3 data-i18n="toolsHeading">ابزارهای کاری من</h3>
+            <p data-i18n="toolsText">محیط کاری محلی برای مدیریت پروژه‌ها و وظایف، یادداشت‌ها، فایل‌ها و Code Studio با پیش‌نمایش HTML، CSS و JavaScript. داده‌ها در مرورگر همین دستگاه ذخیره می‌شوند.</p>
+          </div>
+          <a class="action-link primary workspace-action" href="/tools/"><span data-i18n="toolsAction">ورود به فضای کاری</span><span class="arrow">↗</span></a>
+        </div>
+      </div>
+    </section>
 
-  <section class="content-section" id="projects"><div class="wrap">
-    <div class="section-heading reveal"><div><div class="section-index">03 / SELECTED WORK</div><h2 class="section-title">پروژه‌های منتخب<span class="title-mark">.</span></h2></div><p class="section-description">بخشی از پروژه‌هایی که مسیر ساخت و تجربه فنی من را نشان می‌دهند؛ همراه با لینک مستقیم کد و اجرا.</p></div>
-    <div class="projects-grid">
-      <article class="project reveal"><div class="project-top"><span class="project-id">01 / NEON-OD</span><span class="project-type">BROWSER GAME</span></div><div class="project-visual neon" aria-label="نمای گرافیکی بازی NEON OVERDRIVE"><div class="game-preview"><div class="game-hud"><span>LEVEL 01</span><span>● 00420</span></div><div class="game-track"><i></i><i></i><i></i><b></b></div><div class="game-readout">NEON <strong>OVERDRIVE</strong></div><div class="game-foot"><span>RUN</span><span>JUMP&nbsp; / &nbsp;DASH</span></div></div><span class="visual-coord">RHYTHM PLATFORMER / CANVAS</span></div><h3>NEON OVERDRIVE</h3><p>بازی پلتفرمر ریتمیک تحت وب با مناطق متعدد، موانع پویا، سیستم پیشرفت و موسیقی و افکت‌های صوتی تولیدشده در مرورگر.</p><div class="stack">HTML · CSS · JAVASCRIPT · CANVAS · WEB AUDIO</div><div class="project-links"><a href="https://tahadev24.github.io/NEON-OVERDRIVE/" target="_blank" rel="noopener noreferrer">اجرای بازی <b>↗</b></a><a href="https://github.com/TahaDev24/NEON-OVERDRIVE" target="_blank" rel="noopener noreferrer">سورس کد <b>↗</b></a></div></article>
-      <article class="project reveal delay-1"><div class="project-top"><span class="project-id">02 / PY-SCAN</span><span class="project-type">DEVELOPER TOOL</span></div><div class="project-visual scanner" aria-label="نمای گرافیکی گزارش تحلیل کد پایتون"><div class="scan-preview"><div class="scan-title"><span></span><span></span><span></span><b>SCAN REPORT</b></div><div class="code-lines"><i>def&nbsp; inspect_file():</i><i>&nbsp;&nbsp; tree = parse(source)</i><i>&nbsp;&nbsp; analyze(tree)</i><i class="code-muted"># static analysis</i></div><div class="scan-result"><b>ANALYSIS COMPLETE</b><span>SYNTAX&nbsp; <strong>OK</strong></span><span>RISK&nbsp; <strong>CHECKED</strong></span></div></div><span class="visual-coord">PYTHON / AST ANALYSIS</span></div><h3>Python Scanner</h3><p>ابزار تحلیل ایستای پروژه‌های پایتون برای بررسی ساختار کد، خطاهای نحوی و الگوهای مشکوک؛ بدون اجرای کدهای بررسی‌شده.</p><div class="stack">PYTHON · KIVY · AST · JSON</div><div class="project-links"><a href="https://github.com/TahaDev24/Python-Scanner" target="_blank" rel="noopener noreferrer">مشاهده مخزن <b>↗</b></a></div></article>
-      <article class="project reveal"><div class="project-top"><span class="project-id">03 / HTML LAB</span><span class="project-type">WEB DEVELOPMENT</span></div><div class="project-visual web" aria-label="نمای گرافیکی مجموعه پروژه‌های وب"><div class="web-preview"><div class="browser-bar"><span></span><span></span><span></span><b>HTML PROJECTS</b></div><div class="web-showcase"><div class="web-tile crown"><b>THE LAST<br>CROWN</b><small>STRATEGY GAME</small></div><div class="web-tile dragon"><b>JUMONG</b><small>DRAGON PATH</small></div></div><div class="web-footer"><span>WEB EXPERIENCES</span><span>02 / COLLECTION</span></div></div><span class="visual-coord">HTML / CSS / JAVASCRIPT</span></div><h3>HTML Projects</h3><p>مجموعه‌ای از پروژه‌های تعاملی و بازی‌های مرورگری؛ از مسیر اژدهای جومونگ تا بازی استراتژیک The Last Crown.</p><div class="stack">HTML · CSS · JAVASCRIPT · CANVAS</div><div class="project-links"><a href="https://github.com/TahaDev24/HTML-Projects" target="_blank" rel="noopener noreferrer">مشاهده پروژه‌ها <b>↗</b></a></div></article>
-      <article class="project reveal delay-1"><div class="project-top"><span class="project-id">04 / PYTHON LAB</span><span class="project-type">SOFTWARE &amp; BOTS</span></div><div class="project-visual data" aria-label="نمای گرافیکی ابزارها و پروژه‌های پایتون"><div class="terminal-preview"><div class="terminal-head"><span>PYTHON WORKSPACE</span><b>● ● ●</b></div><div class="terminal-command"><i>›</i> python projects.py</div><div class="terminal-row"><span>01</span><b>SAFABAT BOT</b><em>ACTIVE</em></div><div class="terminal-row"><span>02</span><b>JUMONG BOT</b><em>MODULE</em></div><div class="terminal-row"><span>03</span><b>DATA / SQLITE</b><em>TOOLS</em></div></div><span class="visual-coord">SOFTWARE / AUTOMATION</span></div><h3>Python Projects</h3><p>مخزن پروژه‌های پایتون با تمرکز بر توسعه نرم‌افزار، بات‌ها، کار با API، پایگاه داده و خودکارسازی.</p><div class="stack">PYTHON · SQLITE · API · AUTOMATION</div><div class="project-links"><a href="https://github.com/TahaDev24/Python-Projects" target="_blank" rel="noopener noreferrer">مشاهده مخزن <b>↗</b></a></div></article>
-      <article class="project reveal"><div class="project-top"><span class="project-id">05 / PYTHON-HUB</span><span class="project-type">PYTHON ECOSYSTEM</span></div><div class="project-visual hub" aria-label="نمای گرافیکی معماری ماژولار Python Hub"><div class="hub-preview"><div class="hub-core">HUB</div><span class="hub-module m1">CLI</span><span class="hub-module m2">API</span><span class="hub-module m3">WEB</span><span class="hub-module m4">PLUGINS</span><i class="hub-link l1"></i><i class="hub-link l2"></i><i class="hub-link l3"></i><i class="hub-link l4"></i></div><span class="visual-coord">CORE / MODULES / EXTENSIONS</span></div><h3>Python Hub</h3><p>فضایی یکپارچه و ماژولار برای ابزارهای اکوسیستم پایتون؛ با ایده هسته، کاتالوگ، افزونه‌ها، CLI، API و رابط وب. پروژه در مرحله توسعه اولیه است.</p><div class="stack">PYTHON · FASTAPI · CLI · PLUGINS · WEB</div><div class="project-links"><a href="https://github.com/TahaDev24/PYTHON-HUB" target="_blank" rel="noopener noreferrer">مشاهده مخزن <b>↗</b></a></div></article>
-    </div>
-    <div class="more-projects reveal"><div><strong>پروژه‌های بیشتر</strong><p>برای دیدن مخزن‌ها، آزمایش‌ها و پروژه‌های دیگر به پروفایل GitHub سر بزن.</p></div><a class="action ghost" href="https://github.com/TahaDev24?tab=repositories" target="_blank" rel="noopener noreferrer">همه مخزن‌ها <span class="arrow">↗</span></a></div>
-  </div></section>
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div>
+            <div class="section-number"><span>05</span> / TOOLKIT</div>
+            <h2 class="section-title" data-i18n="skillsTitle">فناوری‌ها و ابزارها</h2>
+          </div>
+          <p class="section-description" data-i18n="skillsDescription">فناوری‌هایی که در پروژه‌ها و تمرین‌های فنی با آن‌ها کار می‌کنم.</p>
+        </div>
+        <div class="skills-layout">
+          <div class="skills-intro reveal">
+            <strong data-i18n="skillsIntro">ابزار مناسب، برای مسئلهٔ درست.</strong>
+            <p data-i18n="skillsIntroText">تمرکز فقط روی نام فناوری‌ها نیست؛ انتخاب و ترکیب درست آن‌ها برای ساخت راهکارهای قابل استفاده اهمیت بیشتری دارد.</p>
+          </div>
+          <div class="skills-grid reveal delay-1">
+            <div class="skill-item"><strong>PYTHON</strong><span data-i18n="skillPython">برنامه‌نویسی</span></div>
+            <div class="skill-item"><strong>SQLITE</strong><span data-i18n="skillSqlite">پایگاه داده</span></div>
+            <div class="skill-item"><strong>HTML / CSS</strong><span data-i18n="skillHtml">ساختار و ظاهر وب</span></div>
+            <div class="skill-item"><strong>JAVASCRIPT</strong><span data-i18n="skillJs">تعامل در وب</span></div>
+            <div class="skill-item"><strong>REST APIs</strong><span data-i18n="skillApi">اتصال سرویس‌ها</span></div>
+            <div class="skill-item"><strong>GIT / GITHUB</strong><span data-i18n="skillGit">مدیریت نسخه</span></div>
+            <div class="skill-item"><strong>AI / ML</strong><span data-i18n="skillAi">کاوش هوش مصنوعی</span></div>
+            <div class="skill-item"><strong>AUTOMATION</strong><span data-i18n="skillAutomation">بات و خودکارسازی</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-  <section class="content-section" id="tools"><div class="wrap">
-    <div class="section-heading reveal"><div><div class="section-index">04 / WORKSPACE</div><h2 class="section-title">ابزارها و محصولات<span class="title-mark">.</span></h2></div><p class="section-description">محیط شخصی برای مدیریت پروژه‌ها، یادداشت‌ها، فایل‌ها و آزمایش کد در مرورگر.</p></div>
-    <div class="workspace-banner reveal"><div class="workspace-graphic" aria-hidden="true"><span></span><span></span><span></span><b>TH</b></div><div class="workspace-copy"><div class="micro">TAHA HESARAKI / PERSONAL WORKSPACE</div><h3>فضای کاری شخصی</h3><p>مدیریت پروژه‌ها و وظایف، Code Studio با پیش‌نمایش HTML/CSS/JavaScript، فایل‌ها و گزارش پیشرفت. داده‌ها در مرورگر همین دستگاه ذخیره می‌شوند.</p></div><a class="action primary" href="/tools/">ورود به فضای کاری <span class="arrow">↗</span></a></div>
-  </div></section>
+    <section class="section" id="github">
+      <div class="container">
+        <div class="github-panel reveal">
+          <div>
+            <div class="micro">06 / OPEN SOURCE</div>
+            <h3 data-i18n="githubTitle">کدها و فعالیت‌های من</h3>
+            <p data-i18n="githubText">برای مشاهدهٔ مخزن‌ها، سورس‌کدها و پروژه‌های بیشتر، پروفایل GitHub را ببین.</p>
+          </div>
+          <div class="github-actions">
+            <a class="action-link primary" href="https://github.com/TahaDev24" target="_blank" rel="noopener noreferrer"><span data-i18n="githubProfile">باز کردن پروفایل</span><span class="arrow">↗</span></a>
+            <a class="action-link" href="https://github.com/TahaDev24?tab=repositories" target="_blank" rel="noopener noreferrer"><span data-i18n="githubRepos">همهٔ مخزن‌ها</span><span class="arrow">↗</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
 
-  <section class="content-section" id="skills"><div class="wrap">
-    <div class="section-heading reveal"><div><div class="section-index">05 / TOOLKIT</div><h2 class="section-title">فناوری‌ها و ابزارها<span class="title-mark">.</span></h2></div><p class="section-description">ابزارهایی که در پروژه‌ها و تمرین‌های فنی با آن‌ها کار می‌کنم.</p></div>
-    <div class="skill-layout"><div class="skill-intro reveal"><strong>ابزار مناسب،<br>برای مسئله درست.</strong><p>تمرکز فقط روی یادگرفتن فناوری‌ها نیست؛ انتخاب و ترکیب درست آن‌ها برای ساخت راهکارهای قابل استفاده اهمیت بیشتری دارد.</p></div><div class="skill-list reveal delay-1">
-      <div class="skill"><b>PYTHON</b><span>برنامه‌نویسی</span></div><div class="skill"><b>SQLITE</b><span>پایگاه داده</span></div>
-      <div class="skill"><b>HTML / CSS</b><span>توسعه وب</span></div><div class="skill"><b>JAVASCRIPT</b><span>وب تعاملی</span></div>
-      <div class="skill"><b>REST APIs</b><span>اتصال سرویس‌ها</span></div><div class="skill"><b>GIT / GITHUB</b><span>مدیریت نسخه</span></div>
-      <div class="skill"><b>AI / ML</b><span>هوش مصنوعی</span></div><div class="skill"><b>AUTOMATION</b><span>بات و خودکارسازی</span></div>
-    </div></div>
-  </div></section>
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-panel reveal">
+          <div class="contact-copy">
+            <div class="micro" data-i18n="contactNumber">07 / CONNECT</div>
+            <h2 data-i18n="contactTitle">برای همکاری و گفت‌وگو</h2>
+            <p data-i18n="contactText">برای دنبال‌کردن پروژه‌ها یا مطرح‌کردن پیشنهاد و بازخورد، از طریق GitHub در دسترس هستم.</p>
+          </div>
+          <a class="action-link primary" href="https://github.com/TahaDev24" target="_blank" rel="noopener noreferrer"><span data-i18n="contactAction">ارتباط در GitHub</span><span class="arrow">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
 
-  <section class="content-section contact-section" id="contact"><div class="wrap"><div class="contact-panel reveal">
-    <div class="contact-orbit" aria-hidden="true"></div><div class="contact-copy"><div class="section-index">06 / CONNECT</div><h2>بیایید چیزی بسازیم<span>.</span></h2><p>برای دیدن پروژه‌ها، سورس‌کدها و دنبال‌کردن کارهای من، به GitHub سر بزن.</p></div>
-    <a class="action primary" href="https://github.com/TahaDev24" target="_blank" rel="noopener noreferrer">ارتباط در GitHub <span class="arrow">↗</span></a>
-  </div></div></section>
-</main>
-<footer class="wrap"><span>© <span id="year"></span> TAHA HESARAKI / PERSONAL SITE</span><a href="#home">BACK TO TOP ↑</a></footer>
-<script src="/assets/js/silver-field.js?v=20261123-dust3" defer></script>
-<script src="/assets/js/site.js?v=20261122-4" defer></script>
+  <footer class="container site-footer">
+    <span>© <span id="current-year"></span> <span data-i18n="footerLabel">TAHA HESARAKI / PERSONAL WEBSITE</span></span>
+    <a href="#home" data-i18n="backToTop">بازگشت به بالا ↑</a>
+  </footer>
+
+  <script src="/assets/js/portfolio.js?v=20261207-1" defer></script>
 </body>
 </html>
